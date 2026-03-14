@@ -1,0 +1,2097 @@
+year,month,crime_class,subcategory,count
+2017,1,Aggravated Assault,Firearm,202
+2017,1,Aggravated Assault,Hands/feet,252
+2017,1,Aggravated Assault,Knife/cutting instrument,117
+2017,1,Aggravated Assault,Other dangerous weapon,204
+2017,1,Assault,Other assaults-simple,1550
+2017,1,Burglary,Attempted forcible entry,63
+2017,1,Burglary,Forcible entry,896
+2017,1,Burglary,Unlawful entry-No force,317
+2017,1,Criminal Homicide,Murder,9
+2017,1,Larceny-Theft,Larceny-Theft,3359
+2017,1,Motor Vehicle Theft,Autos,938
+2017,1,Motor Vehicle Theft,Other vehicles,39
+2017,1,Motor Vehicle Theft,Trucks and buses,170
+2017,1,Rape,Attempted forcible rape,2
+2017,1,Rape,Rape by force,55
+2017,1,Robbery,Firearm,164
+2017,1,Robbery,Knife/cutting instrument,46
+2017,1,Robbery,Other dangerous weapon,41
+2017,1,Robbery,Strong-arm,216
+2017,2,Aggravated Assault,Firearm,169
+2017,2,Aggravated Assault,Hands/feet,213
+2017,2,Aggravated Assault,Knife/cutting instrument,78
+2017,2,Aggravated Assault,Other dangerous weapon,159
+2017,2,Assault,Other assaults-simple,1288
+2017,2,Burglary,Attempted forcible entry,63
+2017,2,Burglary,Forcible entry,647
+2017,2,Burglary,Unlawful entry-No force,276
+2017,2,Criminal Homicide,Murder,11
+2017,2,Larceny-Theft,Larceny-Theft,2742
+2017,2,Motor Vehicle Theft,Autos,1054
+2017,2,Motor Vehicle Theft,Other vehicles,46
+2017,2,Motor Vehicle Theft,Trucks and buses,168
+2017,2,Rape,Attempted forcible rape,2
+2017,2,Rape,Rape by force,41
+2017,2,Robbery,Firearm,101
+2017,2,Robbery,Knife/cutting instrument,33
+2017,2,Robbery,Strong-arm,224
+2017,3,Aggravated Assault,Firearm,197
+2017,3,Aggravated Assault,Hands/feet,261
+2017,3,Aggravated Assault,Knife/cutting instrument,128
+2017,3,Aggravated Assault,Other dangerous weapon,212
+2017,3,Assault,Other assaults-simple,1587
+2017,3,Burglary,Attempted forcible entry,62
+2017,3,Burglary,Forcible entry,709
+2017,3,Burglary,Unlawful entry-No force,293
+2017,3,Criminal Homicide,Murder,15
+2017,3,Larceny-Theft,Larceny-Theft,2967
+2017,3,Motor Vehicle Theft,Autos,826
+2017,3,Motor Vehicle Theft,Other vehicles,44
+2017,3,Motor Vehicle Theft,Trucks and buses,139
+2017,3,Rape,Attempted forcible rape,6
+2017,3,Rape,Rape by force,71
+2017,3,Robbery,Firearm,96
+2017,3,Robbery,Knife/cutting instrument,26
+2017,3,Robbery,Other dangerous weapon,33
+2017,3,Robbery,Strong-arm,231
+2017,4,Aggravated Assault,Firearm,218
+2017,4,Aggravated Assault,Hands/feet,282
+2017,4,Aggravated Assault,Knife/cutting instrument,110
+2017,4,Aggravated Assault,Other dangerous weapon,186
+2017,4,Assault,Other assaults-simple,1472
+2017,4,Burglary,Attempted forcible entry,65
+2017,4,Burglary,Forcible entry,697
+2017,4,Burglary,Unlawful entry-No force,288
+2017,4,Criminal Homicide,Murder,19
+2017,4,Larceny-Theft,Larceny-Theft,2807
+2017,4,Motor Vehicle Theft,Autos,830
+2017,4,Motor Vehicle Theft,Other vehicles,44
+2017,4,Motor Vehicle Theft,Trucks and buses,112
+2017,4,Rape,Attempted forcible rape,4
+2017,4,Rape,Rape by force,64
+2017,4,Robbery,Firearm,98
+2017,4,Robbery,Knife/cutting instrument,31
+2017,4,Robbery,Other dangerous weapon,47
+2017,4,Robbery,Strong-arm,198
+2017,5,Aggravated Assault,Firearm,177
+2017,5,Aggravated Assault,Hands/feet,282
+2017,5,Aggravated Assault,Knife/cutting instrument,101
+2017,5,Aggravated Assault,Other dangerous weapon,242
+2017,5,Assault,Other assaults-simple,1557
+2017,5,Burglary,Attempted forcible entry,57
+2017,5,Burglary,Forcible entry,784
+2017,5,Burglary,Unlawful entry-No force,314
+2017,5,Criminal Homicide,Murder,13
+2017,5,Larceny-Theft,Larceny-Theft,2906
+2017,5,Motor Vehicle Theft,Autos,842
+2017,5,Motor Vehicle Theft,Other vehicles,56
+2017,5,Motor Vehicle Theft,Trucks and buses,133
+2017,5,Rape,Attempted forcible rape,8
+2017,5,Rape,Rape by force,71
+2017,5,Robbery,Firearm,123
+2017,5,Robbery,Knife/cutting instrument,27
+2017,5,Robbery,Other dangerous weapon,38
+2017,5,Robbery,Strong-arm,239
+2017,6,Aggravated Assault,Firearm,185
+2017,6,Aggravated Assault,Hands/feet,260
+2017,6,Aggravated Assault,Knife/cutting instrument,109
+2017,6,Aggravated Assault,Other dangerous weapon,241
+2017,6,Assault,Other assaults-simple,1430
+2017,6,Burglary,Attempted forcible entry,74
+2017,6,Burglary,Forcible entry,778
+2017,6,Burglary,Unlawful entry-No force,279
+2017,6,Criminal Homicide,Murder,12
+2017,6,Larceny-Theft,Larceny-Theft,2704
+2017,6,Motor Vehicle Theft,Autos,791
+2017,6,Motor Vehicle Theft,Other vehicles,54
+2017,6,Motor Vehicle Theft,Trucks and buses,119
+2017,6,Rape,Attempted forcible rape,9
+2017,6,Rape,Rape by force,49
+2017,6,Robbery,Firearm,98
+2017,6,Robbery,Knife/cutting instrument,25
+2017,6,Robbery,Other dangerous weapon,49
+2017,6,Robbery,Strong-arm,225
+2017,7,Aggravated Assault,Firearm,195
+2017,7,Aggravated Assault,Hands/feet,279
+2017,7,Aggravated Assault,Knife/cutting instrument,113
+2017,7,Aggravated Assault,Other dangerous weapon,239
+2017,7,Assault,Other assaults-simple,1416
+2017,7,Burglary,Attempted forcible entry,73
+2017,7,Burglary,Forcible entry,723
+2017,7,Burglary,Unlawful entry-No force,324
+2017,7,Criminal Homicide,Murder,19
+2017,7,Larceny-Theft,Larceny-Theft,2719
+2017,7,Motor Vehicle Theft,Autos,879
+2017,7,Motor Vehicle Theft,Other vehicles,38
+2017,7,Motor Vehicle Theft,Trucks and buses,145
+2017,7,Rape,Attempted forcible rape,11
+2017,7,Rape,Rape by force,60
+2017,7,Robbery,Firearm,109
+2017,7,Robbery,Knife/cutting instrument,24
+2017,7,Robbery,Other dangerous weapon,29
+2017,7,Robbery,Strong-arm,182
+2017,8,Aggravated Assault,Firearm,174
+2017,8,Aggravated Assault,Hands/feet,221
+2017,8,Aggravated Assault,Knife/cutting instrument,131
+2017,8,Aggravated Assault,Other dangerous weapon,243
+2017,8,Assault,Other assaults-simple,1666
+2017,8,Burglary,Attempted forcible entry,75
+2017,8,Burglary,Forcible entry,682
+2017,8,Burglary,Unlawful entry-No force,317
+2017,8,Criminal Homicide,Murder,18
+2017,8,Larceny-Theft,Larceny-Theft,2809
+2017,8,Motor Vehicle Theft,Autos,817
+2017,8,Motor Vehicle Theft,Other vehicles,54
+2017,8,Motor Vehicle Theft,Trucks and buses,148
+2017,8,Rape,Attempted forcible rape,4
+2017,8,Rape,Rape by force,76
+2017,8,Robbery,Firearm,125
+2017,8,Robbery,Knife/cutting instrument,30
+2017,8,Robbery,Other dangerous weapon,41
+2017,8,Robbery,Strong-arm,234
+2017,9,Aggravated Assault,Firearm,161
+2017,9,Aggravated Assault,Hands/feet,263
+2017,9,Aggravated Assault,Knife/cutting instrument,115
+2017,9,Aggravated Assault,Other dangerous weapon,217
+2017,9,Assault,Other assaults-simple,1493
+2017,9,Burglary,Attempted forcible entry,60
+2017,9,Burglary,Forcible entry,622
+2017,9,Burglary,Unlawful entry-No force,302
+2017,9,Criminal Homicide,Murder,20
+2017,9,Larceny-Theft,Larceny-Theft,2759
+2017,9,Motor Vehicle Theft,Autos,806
+2017,9,Motor Vehicle Theft,Other vehicles,43
+2017,9,Motor Vehicle Theft,Trucks and buses,127
+2017,9,Rape,Attempted forcible rape,3
+2017,9,Rape,Rape by force,66
+2017,9,Robbery,Firearm,94
+2017,9,Robbery,Knife/cutting instrument,26
+2017,9,Robbery,Other dangerous weapon,43
+2017,9,Robbery,Strong-arm,186
+2017,10,Aggravated Assault,Firearm,223
+2017,10,Aggravated Assault,Hands/feet,202
+2017,10,Aggravated Assault,Knife/cutting instrument,93
+2017,10,Aggravated Assault,Other dangerous weapon,230
+2017,10,Assault,Other assaults-simple,1614
+2017,10,Burglary,Attempted forcible entry,68
+2017,10,Burglary,Forcible entry,703
+2017,10,Burglary,Unlawful entry-No force,284
+2017,10,Criminal Homicide,Murder,18
+2017,10,Larceny-Theft,Larceny-Theft,2814
+2017,10,Motor Vehicle Theft,Autos,790
+2017,10,Motor Vehicle Theft,Other vehicles,56
+2017,10,Motor Vehicle Theft,Trucks and buses,144
+2017,10,Rape,Attempted forcible rape,8
+2017,10,Rape,Rape by force,64
+2017,10,Robbery,Firearm,109
+2017,10,Robbery,Knife/cutting instrument,44
+2017,10,Robbery,Other dangerous weapon,51
+2017,10,Robbery,Strong-arm,224
+2017,11,Aggravated Assault,Firearm,174
+2017,11,Aggravated Assault,Hands/feet,191
+2017,11,Aggravated Assault,Knife/cutting instrument,108
+2017,11,Aggravated Assault,Other dangerous weapon,225
+2017,11,Assault,Other assaults-simple,1492
+2017,11,Burglary,Attempted forcible entry,70
+2017,11,Burglary,Forcible entry,705
+2017,11,Burglary,Unlawful entry-No force,300
+2017,11,Criminal Homicide,Murder,6
+2017,11,Larceny-Theft,Larceny-Theft,2884
+2017,11,Motor Vehicle Theft,Autos,816
+2017,11,Motor Vehicle Theft,Other vehicles,69
+2017,11,Motor Vehicle Theft,Trucks and buses,146
+2017,11,Rape,Attempted forcible rape,4
+2017,11,Rape,Rape by force,59
+2017,11,Robbery,Firearm,113
+2017,11,Robbery,Knife/cutting instrument,23
+2017,11,Robbery,Other dangerous weapon,41
+2017,11,Robbery,Strong-arm,164
+2017,12,Aggravated Assault,Firearm,139
+2017,12,Aggravated Assault,Hands/feet,232
+2017,12,Aggravated Assault,Knife/cutting instrument,88
+2017,12,Aggravated Assault,Other dangerous weapon,205
+2017,12,Assault,Other assaults-simple,1326
+2017,12,Burglary,Attempted forcible entry,64
+2017,12,Burglary,Forcible entry,733
+2017,12,Burglary,Unlawful entry-No force,270
+2017,12,Criminal Homicide,Murder,15
+2017,12,Larceny-Theft,Larceny-Theft,2944
+2017,12,Motor Vehicle Theft,Autos,825
+2017,12,Motor Vehicle Theft,Other vehicles,54
+2017,12,Motor Vehicle Theft,Trucks and buses,109
+2017,12,Rape,Attempted forcible rape,7
+2017,12,Rape,Rape by force,52
+2017,12,Robbery,Firearm,151
+2017,12,Robbery,Knife/cutting instrument,23
+2017,12,Robbery,Other dangerous weapon,32
+2017,12,Robbery,Strong-arm,187
+2018,1,Aggravated Assault,Firearm,156
+2018,1,Aggravated Assault,Hands/feet,262
+2018,1,Aggravated Assault,Knife/cutting instrument,113
+2018,1,Aggravated Assault,Other dangerous weapon,185
+2018,1,Assault,Other assaults-simple,1470
+2018,1,Burglary,Attempted forcible entry,67
+2018,1,Burglary,Forcible entry,723
+2018,1,Burglary,Unlawful entry-No force,295
+2018,1,Criminal Homicide,Murder,23
+2018,1,Larceny-Theft,Larceny-Theft,2946
+2018,1,Motor Vehicle Theft,Autos,780
+2018,1,Motor Vehicle Theft,Other vehicles,62
+2018,1,Motor Vehicle Theft,Trucks and buses,138
+2018,1,Rape,Attempted forcible rape,13
+2018,1,Rape,Rape by force,62
+2018,1,Robbery,Firearm,114
+2018,1,Robbery,Knife/cutting instrument,28
+2018,1,Robbery,Other dangerous weapon,46
+2018,1,Robbery,Strong-arm,202
+2018,2,Aggravated Assault,Firearm,140
+2018,2,Aggravated Assault,Hands/feet,201
+2018,2,Aggravated Assault,Knife/cutting instrument,89
+2018,2,Aggravated Assault,Other dangerous weapon,162
+2018,2,Assault,Other assaults-simple,1352
+2018,2,Burglary,Attempted forcible entry,64
+2018,2,Burglary,Forcible entry,561
+2018,2,Burglary,Unlawful entry-No force,251
+2018,2,Criminal Homicide,Murder,18
+2018,2,Larceny-Theft,Larceny-Theft,2460
+2018,2,Motor Vehicle Theft,Autos,661
+2018,2,Motor Vehicle Theft,Other vehicles,37
+2018,2,Motor Vehicle Theft,Trucks and buses,117
+2018,2,Rape,Attempted forcible rape,5
+2018,2,Rape,Rape by force,40
+2018,2,Robbery,Firearm,82
+2018,2,Robbery,Knife/cutting instrument,26
+2018,2,Robbery,Other dangerous weapon,25
+2018,2,Robbery,Strong-arm,195
+2018,3,Aggravated Assault,Firearm,193
+2018,3,Aggravated Assault,Hands/feet,234
+2018,3,Aggravated Assault,Knife/cutting instrument,122
+2018,3,Aggravated Assault,Other dangerous weapon,192
+2018,3,Assault,Other assaults-simple,1490
+2018,3,Burglary,Attempted forcible entry,72
+2018,3,Burglary,Forcible entry,674
+2018,3,Burglary,Unlawful entry-No force,241
+2018,3,Criminal Homicide,Murder,8
+2018,3,Larceny-Theft,Larceny-Theft,2774
+2018,3,Motor Vehicle Theft,Autos,726
+2018,3,Motor Vehicle Theft,Other vehicles,66
+2018,3,Motor Vehicle Theft,Trucks and buses,124
+2018,3,Rape,Attempted forcible rape,6
+2018,3,Rape,Rape by force,73
+2018,3,Robbery,Firearm,110
+2018,3,Robbery,Knife/cutting instrument,31
+2018,3,Robbery,Other dangerous weapon,27
+2018,3,Robbery,Strong-arm,188
+2018,4,Aggravated Assault,Firearm,148
+2018,4,Aggravated Assault,Hands/feet,268
+2018,4,Aggravated Assault,Knife/cutting instrument,114
+2018,4,Aggravated Assault,Other dangerous weapon,209
+2018,4,Assault,Other assaults-simple,1490
+2018,4,Burglary,Attempted forcible entry,67
+2018,4,Burglary,Forcible entry,705
+2018,4,Burglary,Unlawful entry-No force,262
+2018,4,Criminal Homicide,Murder,7
+2018,4,Larceny-Theft,Larceny-Theft,2744
+2018,4,Motor Vehicle Theft,Autos,745
+2018,4,Motor Vehicle Theft,Other vehicles,61
+2018,4,Motor Vehicle Theft,Trucks and buses,145
+2018,4,Rape,Attempted forcible rape,5
+2018,4,Rape,Rape by force,70
+2018,4,Robbery,Firearm,90
+2018,4,Robbery,Knife/cutting instrument,38
+2018,4,Robbery,Other dangerous weapon,32
+2018,4,Robbery,Strong-arm,176
+2018,5,Aggravated Assault,Firearm,166
+2018,5,Aggravated Assault,Hands/feet,291
+2018,5,Aggravated Assault,Knife/cutting instrument,110
+2018,5,Aggravated Assault,Other dangerous weapon,256
+2018,5,Assault,Other assaults-simple,1565
+2018,5,Burglary,Attempted forcible entry,53
+2018,5,Burglary,Forcible entry,613
+2018,5,Burglary,Unlawful entry-No force,262
+2018,5,Criminal Homicide,Murder,14
+2018,5,Larceny-Theft,Larceny-Theft,2763
+2018,5,Motor Vehicle Theft,Autos,830
+2018,5,Motor Vehicle Theft,Other vehicles,48
+2018,5,Motor Vehicle Theft,Trucks and buses,147
+2018,5,Rape,Attempted forcible rape,3
+2018,5,Rape,Rape by force,78
+2018,5,Robbery,Firearm,93
+2018,5,Robbery,Knife/cutting instrument,34
+2018,5,Robbery,Other dangerous weapon,35
+2018,5,Robbery,Strong-arm,198
+2018,6,Aggravated Assault,Firearm,169
+2018,6,Aggravated Assault,Hands/feet,248
+2018,6,Aggravated Assault,Knife/cutting instrument,112
+2018,6,Aggravated Assault,Other dangerous weapon,201
+2018,6,Assault,Other assaults-simple,1550
+2018,6,Burglary,Attempted forcible entry,52
+2018,6,Burglary,Forcible entry,609
+2018,6,Burglary,Unlawful entry-No force,246
+2018,6,Criminal Homicide,Murder,23
+2018,6,Larceny-Theft,Larceny-Theft,2604
+2018,6,Motor Vehicle Theft,Autos,766
+2018,6,Motor Vehicle Theft,Other vehicles,44
+2018,6,Motor Vehicle Theft,Trucks and buses,173
+2018,6,Rape,Attempted forcible rape,7
+2018,6,Rape,Rape by force,57
+2018,6,Robbery,Firearm,90
+2018,6,Robbery,Knife/cutting instrument,27
+2018,6,Robbery,Other dangerous weapon,38
+2018,6,Robbery,Strong-arm,186
+2018,7,Aggravated Assault,Firearm,157
+2018,7,Aggravated Assault,Hands/feet,276
+2018,7,Aggravated Assault,Knife/cutting instrument,104
+2018,7,Aggravated Assault,Other dangerous weapon,243
+2018,7,Assault,Other assaults-simple,1563
+2018,7,Burglary,Attempted forcible entry,44
+2018,7,Burglary,Forcible entry,584
+2018,7,Burglary,Unlawful entry-No force,239
+2018,7,Criminal Homicide,Murder,17
+2018,7,Larceny-Theft,Larceny-Theft,2506
+2018,7,Motor Vehicle Theft,Autos,733
+2018,7,Motor Vehicle Theft,Other vehicles,67
+2018,7,Motor Vehicle Theft,Trucks and buses,144
+2018,7,Rape,Attempted forcible rape,13
+2018,7,Rape,Rape by force,66
+2018,7,Robbery,Firearm,94
+2018,7,Robbery,Knife/cutting instrument,33
+2018,7,Robbery,Other dangerous weapon,48
+2018,7,Robbery,Strong-arm,221
+2018,8,Aggravated Assault,Firearm,175
+2018,8,Aggravated Assault,Hands/feet,252
+2018,8,Aggravated Assault,Knife/cutting instrument,91
+2018,8,Aggravated Assault,Other dangerous weapon,217
+2018,8,Assault,Other assaults-simple,1546
+2018,8,Burglary,Attempted forcible entry,54
+2018,8,Burglary,Forcible entry,656
+2018,8,Burglary,Unlawful entry-No force,255
+2018,8,Criminal Homicide,Murder,10
+2018,8,Larceny-Theft,Larceny-Theft,2805
+2018,8,Motor Vehicle Theft,Autos,709
+2018,8,Motor Vehicle Theft,Other vehicles,55
+2018,8,Motor Vehicle Theft,Trucks and buses,141
+2018,8,Rape,Attempted forcible rape,11
+2018,8,Rape,Rape by force,66
+2018,8,Robbery,Firearm,96
+2018,8,Robbery,Knife/cutting instrument,27
+2018,8,Robbery,Other dangerous weapon,36
+2018,8,Robbery,Strong-arm,227
+2018,9,Aggravated Assault,Firearm,175
+2018,9,Aggravated Assault,Hands/feet,234
+2018,9,Aggravated Assault,Knife/cutting instrument,110
+2018,9,Aggravated Assault,Other dangerous weapon,186
+2018,9,Assault,Other assaults-simple,1516
+2018,9,Burglary,Attempted forcible entry,59
+2018,9,Burglary,Forcible entry,604
+2018,9,Burglary,Unlawful entry-No force,227
+2018,9,Criminal Homicide,Murder,14
+2018,9,Larceny-Theft,Larceny-Theft,2551
+2018,9,Motor Vehicle Theft,Autos,661
+2018,9,Motor Vehicle Theft,Other vehicles,69
+2018,9,Motor Vehicle Theft,Trucks and buses,160
+2018,9,Rape,Attempted forcible rape,10
+2018,9,Rape,Rape by force,73
+2018,9,Robbery,Firearm,69
+2018,9,Robbery,Knife/cutting instrument,23
+2018,9,Robbery,Other dangerous weapon,33
+2018,9,Robbery,Strong-arm,170
+2018,10,Aggravated Assault,Firearm,157
+2018,10,Aggravated Assault,Hands/feet,265
+2018,10,Aggravated Assault,Knife/cutting instrument,121
+2018,10,Aggravated Assault,Other dangerous weapon,221
+2018,10,Assault,Other assaults-simple,1485
+2018,10,Burglary,Attempted forcible entry,62
+2018,10,Burglary,Forcible entry,690
+2018,10,Burglary,Unlawful entry-No force,227
+2018,10,Criminal Homicide,Murder,13
+2018,10,Larceny-Theft,Larceny-Theft,2899
+2018,10,Motor Vehicle Theft,Autos,749
+2018,10,Motor Vehicle Theft,Other vehicles,66
+2018,10,Motor Vehicle Theft,Trucks and buses,161
+2018,10,Rape,Attempted forcible rape,2
+2018,10,Rape,Rape by force,67
+2018,10,Robbery,Firearm,105
+2018,10,Robbery,Knife/cutting instrument,14
+2018,10,Robbery,Other dangerous weapon,37
+2018,10,Robbery,Strong-arm,193
+2018,11,Aggravated Assault,Firearm,162
+2018,11,Aggravated Assault,Hands/feet,228
+2018,11,Aggravated Assault,Knife/cutting instrument,103
+2018,11,Aggravated Assault,Other dangerous weapon,196
+2018,11,Assault,Other assaults-simple,1444
+2018,11,Burglary,Attempted forcible entry,72
+2018,11,Burglary,Forcible entry,641
+2018,11,Burglary,Unlawful entry-No force,212
+2018,11,Criminal Homicide,Murder,18
+2018,11,Larceny-Theft,Larceny-Theft,2647
+2018,11,Motor Vehicle Theft,Autos,668
+2018,11,Motor Vehicle Theft,Other vehicles,57
+2018,11,Motor Vehicle Theft,Trucks and buses,149
+2018,11,Rape,Attempted forcible rape,4
+2018,11,Rape,Rape by force,70
+2018,11,Robbery,Firearm,105
+2018,11,Robbery,Knife/cutting instrument,23
+2018,11,Robbery,Other dangerous weapon,33
+2018,11,Robbery,Strong-arm,194
+2018,12,Aggravated Assault,Firearm,138
+2018,12,Aggravated Assault,Hands/feet,263
+2018,12,Aggravated Assault,Knife/cutting instrument,92
+2018,12,Aggravated Assault,Other dangerous weapon,172
+2018,12,Assault,Other assaults-simple,1346
+2018,12,Burglary,Attempted forcible entry,49
+2018,12,Burglary,Forcible entry,658
+2018,12,Burglary,Unlawful entry-No force,223
+2018,12,Criminal Homicide,Murder,16
+2018,12,Larceny-Theft,Larceny-Theft,2729
+2018,12,Motor Vehicle Theft,Autos,643
+2018,12,Motor Vehicle Theft,Other vehicles,48
+2018,12,Motor Vehicle Theft,Trucks and buses,161
+2018,12,Rape,Attempted forcible rape,5
+2018,12,Rape,Rape by force,54
+2018,12,Robbery,Firearm,100
+2018,12,Robbery,Knife/cutting instrument,22
+2018,12,Robbery,Other dangerous weapon,32
+2018,12,Robbery,Strong-arm,176
+2019,1,Aggravated Assault,Firearm,136
+2019,1,Aggravated Assault,Hands/feet,229
+2019,1,Aggravated Assault,Knife/cutting instrument,71
+2019,1,Aggravated Assault,Other dangerous weapon,201
+2019,1,Assault,Other assaults-simple,1332
+2019,1,Burglary,Attempted forcible entry,51
+2019,1,Burglary,Forcible entry,685
+2019,1,Burglary,Unlawful entry-No force,228
+2019,1,Criminal Homicide,Murder,20
+2019,1,Larceny-Theft,Larceny-Theft,2763
+2019,1,Motor Vehicle Theft,Autos,690
+2019,1,Motor Vehicle Theft,Other vehicles,52
+2019,1,Motor Vehicle Theft,Trucks and buses,194
+2019,1,Rape,Attempted forcible rape,8
+2019,1,Rape,Rape by force,65
+2019,1,Robbery,Firearm,95
+2019,1,Robbery,Knife/cutting instrument,19
+2019,1,Robbery,Other dangerous weapon,42
+2019,1,Robbery,Strong-arm,200
+2019,2,Aggravated Assault,Firearm,102
+2019,2,Aggravated Assault,Hands/feet,194
+2019,2,Aggravated Assault,Knife/cutting instrument,67
+2019,2,Aggravated Assault,Other dangerous weapon,169
+2019,2,Assault,Other assaults-simple,1269
+2019,2,Burglary,Attempted forcible entry,46
+2019,2,Burglary,Forcible entry,517
+2019,2,Burglary,Unlawful entry-No force,192
+2019,2,Criminal Homicide,Murder,13
+2019,2,Larceny-Theft,Larceny-Theft,2532
+2019,2,Motor Vehicle Theft,Autos,566
+2019,2,Motor Vehicle Theft,Other vehicles,46
+2019,2,Motor Vehicle Theft,Trucks and buses,132
+2019,2,Rape,Attempted forcible rape,5
+2019,2,Rape,Rape by force,72
+2019,2,Robbery,Firearm,107
+2019,2,Robbery,Knife/cutting instrument,33
+2019,2,Robbery,Other dangerous weapon,37
+2019,2,Robbery,Strong-arm,170
+2019,3,Aggravated Assault,Firearm,134
+2019,3,Aggravated Assault,Hands/feet,254
+2019,3,Aggravated Assault,Knife/cutting instrument,99
+2019,3,Aggravated Assault,Other dangerous weapon,200
+2019,3,Assault,Other assaults-simple,1364
+2019,3,Burglary,Attempted forcible entry,53
+2019,3,Burglary,Forcible entry,559
+2019,3,Burglary,Unlawful entry-No force,184
+2019,3,Criminal Homicide,Murder,18
+2019,3,Larceny-Theft,Larceny-Theft,2689
+2019,3,Motor Vehicle Theft,Autos,630
+2019,3,Motor Vehicle Theft,Other vehicles,41
+2019,3,Motor Vehicle Theft,Trucks and buses,162
+2019,3,Rape,Attempted forcible rape,4
+2019,3,Rape,Rape by force,65
+2019,3,Robbery,Firearm,82
+2019,3,Robbery,Knife/cutting instrument,20
+2019,3,Robbery,Other dangerous weapon,28
+2019,3,Robbery,Strong-arm,205
+2019,4,Aggravated Assault,Firearm,129
+2019,4,Aggravated Assault,Hands/feet,249
+2019,4,Aggravated Assault,Knife/cutting instrument,101
+2019,4,Aggravated Assault,Other dangerous weapon,212
+2019,4,Assault,Other assaults-simple,1385
+2019,4,Burglary,Attempted forcible entry,53
+2019,4,Burglary,Forcible entry,492
+2019,4,Burglary,Unlawful entry-No force,229
+2019,4,Criminal Homicide,Murder,15
+2019,4,Larceny-Theft,Larceny-Theft,2664
+2019,4,Motor Vehicle Theft,Autos,631
+2019,4,Motor Vehicle Theft,Other vehicles,35
+2019,4,Motor Vehicle Theft,Trucks and buses,149
+2019,4,Rape,Attempted forcible rape,4
+2019,4,Rape,Rape by force,62
+2019,4,Robbery,Firearm,96
+2019,4,Robbery,Knife/cutting instrument,28
+2019,4,Robbery,Other dangerous weapon,43
+2019,4,Robbery,Strong-arm,184
+2019,5,Aggravated Assault,Firearm,148
+2019,5,Aggravated Assault,Hands/feet,268
+2019,5,Aggravated Assault,Knife/cutting instrument,96
+2019,5,Aggravated Assault,Other dangerous weapon,202
+2019,5,Assault,Other assaults-simple,1500
+2019,5,Burglary,Attempted forcible entry,47
+2019,5,Burglary,Forcible entry,530
+2019,5,Burglary,Unlawful entry-No force,209
+2019,5,Criminal Homicide,Murder,9
+2019,5,Larceny-Theft,Larceny-Theft,2781
+2019,5,Motor Vehicle Theft,Autos,631
+2019,5,Motor Vehicle Theft,Other vehicles,80
+2019,5,Motor Vehicle Theft,Trucks and buses,154
+2019,5,Rape,Attempted forcible rape,9
+2019,5,Rape,Rape by force,52
+2019,5,Robbery,Firearm,88
+2019,5,Robbery,Knife/cutting instrument,25
+2019,5,Robbery,Other dangerous weapon,32
+2019,5,Robbery,Strong-arm,218
+2019,6,Aggravated Assault,Firearm,157
+2019,6,Aggravated Assault,Hands/feet,250
+2019,6,Aggravated Assault,Knife/cutting instrument,104
+2019,6,Aggravated Assault,Other dangerous weapon,180
+2019,6,Assault,Other assaults-simple,1476
+2019,6,Burglary,Attempted forcible entry,60
+2019,6,Burglary,Forcible entry,488
+2019,6,Burglary,Unlawful entry-No force,198
+2019,6,Criminal Homicide,Murder,17
+2019,6,Larceny-Theft,Larceny-Theft,2403
+2019,6,Motor Vehicle Theft,Autos,572
+2019,6,Motor Vehicle Theft,Other vehicles,54
+2019,6,Motor Vehicle Theft,Trucks and buses,161
+2019,6,Rape,Attempted forcible rape,6
+2019,6,Rape,Rape by force,52
+2019,6,Robbery,Firearm,89
+2019,6,Robbery,Knife/cutting instrument,29
+2019,6,Robbery,Other dangerous weapon,46
+2019,6,Robbery,Strong-arm,206
+2019,7,Aggravated Assault,Firearm,196
+2019,7,Aggravated Assault,Hands/feet,319
+2019,7,Aggravated Assault,Knife/cutting instrument,124
+2019,7,Aggravated Assault,Other dangerous weapon,221
+2019,7,Assault,Other assaults-simple,1494
+2019,7,Burglary,Attempted forcible entry,35
+2019,7,Burglary,Forcible entry,553
+2019,7,Burglary,Unlawful entry-No force,225
+2019,7,Criminal Homicide,Murder,13
+2019,7,Larceny-Theft,Larceny-Theft,2569
+2019,7,Motor Vehicle Theft,Autos,539
+2019,7,Motor Vehicle Theft,Other vehicles,50
+2019,7,Motor Vehicle Theft,Trucks and buses,140
+2019,7,Rape,Attempted forcible rape,5
+2019,7,Rape,Rape by force,74
+2019,7,Robbery,Firearm,90
+2019,7,Robbery,Knife/cutting instrument,34
+2019,7,Robbery,Other dangerous weapon,49
+2019,7,Robbery,Strong-arm,221
+2019,8,Aggravated Assault,Firearm,138
+2019,8,Aggravated Assault,Hands/feet,316
+2019,8,Aggravated Assault,Knife/cutting instrument,89
+2019,8,Aggravated Assault,Other dangerous weapon,232
+2019,8,Assault,Other assaults-simple,1587
+2019,8,Burglary,Attempted forcible entry,50
+2019,8,Burglary,Forcible entry,561
+2019,8,Burglary,Unlawful entry-No force,225
+2019,8,Criminal Homicide,Murder,12
+2019,8,Larceny-Theft,Larceny-Theft,2505
+2019,8,Motor Vehicle Theft,Autos,593
+2019,8,Motor Vehicle Theft,Other vehicles,60
+2019,8,Motor Vehicle Theft,Trucks and buses,151
+2019,8,Rape,Attempted forcible rape,10
+2019,8,Rape,Rape by force,82
+2019,8,Robbery,Firearm,89
+2019,8,Robbery,Knife/cutting instrument,43
+2019,8,Robbery,Other dangerous weapon,34
+2019,8,Robbery,Strong-arm,213
+2019,9,Aggravated Assault,Firearm,159
+2019,9,Aggravated Assault,Hands/feet,300
+2019,9,Aggravated Assault,Knife/cutting instrument,121
+2019,9,Aggravated Assault,Other dangerous weapon,208
+2019,9,Assault,Other assaults-simple,1560
+2019,9,Burglary,Attempted forcible entry,40
+2019,9,Burglary,Forcible entry,564
+2019,9,Burglary,Unlawful entry-No force,213
+2019,9,Criminal Homicide,Murder,10
+2019,9,Larceny-Theft,Larceny-Theft,2428
+2019,9,Motor Vehicle Theft,Autos,549
+2019,9,Motor Vehicle Theft,Other vehicles,47
+2019,9,Motor Vehicle Theft,Trucks and buses,151
+2019,9,Rape,Attempted forcible rape,3
+2019,9,Rape,Rape by force,77
+2019,9,Robbery,Firearm,72
+2019,9,Robbery,Knife/cutting instrument,29
+2019,9,Robbery,Other dangerous weapon,34
+2019,9,Robbery,Strong-arm,203
+2019,10,Aggravated Assault,Firearm,148
+2019,10,Aggravated Assault,Hands/feet,280
+2019,10,Aggravated Assault,Knife/cutting instrument,124
+2019,10,Aggravated Assault,Other dangerous weapon,204
+2019,10,Assault,Other assaults-simple,1454
+2019,10,Burglary,Attempted forcible entry,48
+2019,10,Burglary,Forcible entry,482
+2019,10,Burglary,Unlawful entry-No force,207
+2019,10,Criminal Homicide,Murder,8
+2019,10,Larceny-Theft,Larceny-Theft,2581
+2019,10,Motor Vehicle Theft,Autos,598
+2019,10,Motor Vehicle Theft,Other vehicles,48
+2019,10,Motor Vehicle Theft,Trucks and buses,185
+2019,10,Rape,Attempted forcible rape,4
+2019,10,Rape,Rape by force,73
+2019,10,Robbery,Firearm,104
+2019,10,Robbery,Knife/cutting instrument,31
+2019,10,Robbery,Other dangerous weapon,37
+2019,10,Robbery,Strong-arm,193
+2019,11,Aggravated Assault,Firearm,117
+2019,11,Aggravated Assault,Hands/feet,233
+2019,11,Aggravated Assault,Knife/cutting instrument,86
+2019,11,Aggravated Assault,Other dangerous weapon,158
+2019,11,Assault,Other assaults-simple,1327
+2019,11,Burglary,Attempted forcible entry,40
+2019,11,Burglary,Forcible entry,547
+2019,11,Burglary,Unlawful entry-No force,194
+2019,11,Criminal Homicide,Murder,5
+2019,11,Larceny-Theft,Larceny-Theft,2506
+2019,11,Motor Vehicle Theft,Autos,627
+2019,11,Motor Vehicle Theft,Other vehicles,48
+2019,11,Motor Vehicle Theft,Trucks and buses,161
+2019,11,Rape,Attempted forcible rape,2
+2019,11,Rape,Rape by force,67
+2019,11,Robbery,Firearm,91
+2019,11,Robbery,Knife/cutting instrument,20
+2019,11,Robbery,Other dangerous weapon,40
+2019,11,Robbery,Strong-arm,201
+2019,12,Aggravated Assault,Firearm,159
+2019,12,Aggravated Assault,Hands/feet,255
+2019,12,Aggravated Assault,Knife/cutting instrument,116
+2019,12,Aggravated Assault,Other dangerous weapon,153
+2019,12,Assault,Other assaults-simple,1347
+2019,12,Burglary,Attempted forcible entry,49
+2019,12,Burglary,Forcible entry,594
+2019,12,Burglary,Unlawful entry-No force,247
+2019,12,Criminal Homicide,Murder,5
+2019,12,Larceny-Theft,Larceny-Theft,2856
+2019,12,Motor Vehicle Theft,Autos,634
+2019,12,Motor Vehicle Theft,Other vehicles,44
+2019,12,Motor Vehicle Theft,Trucks and buses,175
+2019,12,Rape,Attempted forcible rape,9
+2019,12,Rape,Rape by force,71
+2019,12,Robbery,Firearm,102
+2019,12,Robbery,Knife/cutting instrument,30
+2019,12,Robbery,Strong-arm,188
+2020,1,Aggravated Assault,Firearm,137
+2020,1,Aggravated Assault,Hands/feet,219
+2020,1,Aggravated Assault,Knife/cutting instrument,80
+2020,1,Aggravated Assault,Other dangerous weapon,160
+2020,1,Assault,Other assaults-simple,1275
+2020,1,Burglary,Attempted forcible entry,37
+2020,1,Burglary,Forcible entry,588
+2020,1,Burglary,Unlawful entry-No force,211
+2020,1,Criminal Homicide,Murder,10
+2020,1,Larceny-Theft,Larceny-Theft,2795
+2020,1,Motor Vehicle Theft,Autos,615
+2020,1,Motor Vehicle Theft,Other vehicles,56
+2020,1,Motor Vehicle Theft,Trucks and buses,153
+2020,1,Rape,Attempted forcible rape,6
+2020,1,Rape,Rape by force,66
+2020,1,Robbery,Firearm,101
+2020,1,Robbery,Knife/cutting instrument,27
+2020,1,Robbery,Other dangerous weapon,46
+2020,1,Robbery,Strong-arm,193
+2020,2,Aggravated Assault,Firearm,139
+2020,2,Aggravated Assault,Hands/feet,255
+2020,2,Aggravated Assault,Knife/cutting instrument,109
+2020,2,Aggravated Assault,Other dangerous weapon,179
+2020,2,Assault,Other assaults-simple,1319
+2020,2,Burglary,Attempted forcible entry,30
+2020,2,Burglary,Forcible entry,468
+2020,2,Burglary,Unlawful entry-No force,168
+2020,2,Criminal Homicide,Murder,11
+2020,2,Larceny-Theft,Larceny-Theft,2613
+2020,2,Motor Vehicle Theft,Autos,562
+2020,2,Motor Vehicle Theft,Other vehicles,55
+2020,2,Motor Vehicle Theft,Trucks and buses,168
+2020,2,Rape,Attempted forcible rape,4
+2020,2,Rape,Rape by force,64
+2020,2,Robbery,Firearm,87
+2020,2,Robbery,Knife/cutting instrument,28
+2020,2,Robbery,Other dangerous weapon,22
+2020,2,Robbery,Strong-arm,183
+2020,3,Aggravated Assault,Firearm,128
+2020,3,Aggravated Assault,Hands/feet,221
+2020,3,Aggravated Assault,Knife/cutting instrument,113
+2020,3,Aggravated Assault,Other dangerous weapon,204
+2020,3,Assault,Other assaults-simple,1385
+2020,3,Burglary,Attempted forcible entry,63
+2020,3,Burglary,Forcible entry,518
+2020,3,Burglary,Unlawful entry-No force,166
+2020,3,Criminal Homicide,Murder,12
+2020,3,Larceny-Theft,Larceny-Theft,2316
+2020,3,Motor Vehicle Theft,Autos,589
+2020,3,Motor Vehicle Theft,Other vehicles,53
+2020,3,Motor Vehicle Theft,Trucks and buses,170
+2020,3,Rape,Attempted forcible rape,0
+2020,3,Rape,Rape by force,71
+2020,3,Robbery,Firearm,88
+2020,3,Robbery,Knife/cutting instrument,32
+2020,3,Robbery,Other dangerous weapon,39
+2020,3,Robbery,Strong-arm,188
+2020,4,Aggravated Assault,Firearm,148
+2020,4,Aggravated Assault,Hands/feet,171
+2020,4,Aggravated Assault,Knife/cutting instrument,105
+2020,4,Aggravated Assault,Other dangerous weapon,181
+2020,4,Assault,Other assaults-simple,1098
+2020,4,Burglary,Attempted forcible entry,52
+2020,4,Burglary,Forcible entry,514
+2020,4,Burglary,Unlawful entry-No force,175
+2020,4,Criminal Homicide,Manslaughter,1
+2020,4,Criminal Homicide,Murder,14
+2020,4,Larceny-Theft,Larceny-Theft,2235
+2020,4,Motor Vehicle Theft,Autos,737
+2020,4,Motor Vehicle Theft,Other vehicles,79
+2020,4,Motor Vehicle Theft,Trucks and buses,247
+2020,4,Rape,Attempted forcible rape,4
+2020,4,Rape,Rape by force,45
+2020,4,Robbery,Firearm,87
+2020,4,Robbery,Knife/cutting instrument,25
+2020,4,Robbery,Other dangerous weapon,38
+2020,4,Robbery,Strong-arm,133
+2020,5,Aggravated Assault,Firearm,227
+2020,5,Aggravated Assault,Hands/feet,225
+2020,5,Aggravated Assault,Knife/cutting instrument,116
+2020,5,Aggravated Assault,Other dangerous weapon,221
+2020,5,Assault,Other assaults-simple,1251
+2020,5,Burglary,Attempted forcible entry,43
+2020,5,Burglary,Forcible entry,549
+2020,5,Burglary,Unlawful entry-No force,193
+2020,5,Criminal Homicide,Murder,14
+2020,5,Larceny-Theft,Larceny-Theft,2306
+2020,5,Motor Vehicle Theft,Autos,851
+2020,5,Motor Vehicle Theft,Other vehicles,56
+2020,5,Motor Vehicle Theft,Trucks and buses,281
+2020,5,Rape,Attempted forcible rape,7
+2020,5,Rape,Rape by force,44
+2020,5,Robbery,Firearm,78
+2020,5,Robbery,Knife/cutting instrument,34
+2020,5,Robbery,Other dangerous weapon,42
+2020,5,Robbery,Strong-arm,162
+2020,6,Aggravated Assault,Firearm,156
+2020,6,Aggravated Assault,Hands/feet,234
+2020,6,Aggravated Assault,Knife/cutting instrument,110
+2020,6,Aggravated Assault,Other dangerous weapon,213
+2020,6,Assault,Other assaults-simple,1192
+2020,6,Burglary,Attempted forcible entry,41
+2020,6,Burglary,Forcible entry,512
+2020,6,Burglary,Unlawful entry-No force,175
+2020,6,Criminal Homicide,Manslaughter,-1
+2020,6,Criminal Homicide,Murder,23
+2020,6,Larceny-Theft,Larceny-Theft,2421
+2020,6,Motor Vehicle Theft,Autos,864
+2020,6,Motor Vehicle Theft,Other vehicles,59
+2020,6,Motor Vehicle Theft,Trucks and buses,286
+2020,6,Rape,Attempted forcible rape,4
+2020,6,Rape,Rape by force,67
+2020,6,Robbery,Firearm,72
+2020,6,Robbery,Knife/cutting instrument,27
+2020,6,Robbery,Other dangerous weapon,37
+2020,6,Robbery,Strong-arm,197
+2020,7,Aggravated Assault,Firearm,249
+2020,7,Aggravated Assault,Hands/feet,246
+2020,7,Aggravated Assault,Knife/cutting instrument,149
+2020,7,Aggravated Assault,Other dangerous weapon,244
+2020,7,Assault,Other assaults-simple,1228
+2020,7,Burglary,Attempted forcible entry,33
+2020,7,Burglary,Forcible entry,453
+2020,7,Burglary,Unlawful entry-No force,214
+2020,7,Criminal Homicide,Murder,19
+2020,7,Larceny-Theft,Larceny-Theft,2535
+2020,7,Motor Vehicle Theft,Autos,844
+2020,7,Motor Vehicle Theft,Other vehicles,68
+2020,7,Motor Vehicle Theft,Trucks and buses,273
+2020,7,Rape,Attempted forcible rape,5
+2020,7,Rape,Rape by force,82
+2020,7,Robbery,Firearm,57
+2020,7,Robbery,Knife/cutting instrument,21
+2020,7,Robbery,Other dangerous weapon,35
+2020,7,Robbery,Strong-arm,163
+2020,8,Aggravated Assault,Firearm,247
+2020,8,Aggravated Assault,Hands/feet,265
+2020,8,Aggravated Assault,Knife/cutting instrument,118
+2020,8,Aggravated Assault,Other dangerous weapon,247
+2020,8,Assault,Other assaults-simple,1251
+2020,8,Burglary,Attempted forcible entry,49
+2020,8,Burglary,Forcible entry,416
+2020,8,Burglary,Unlawful entry-No force,157
+2020,8,Criminal Homicide,Murder,17
+2020,8,Larceny-Theft,Larceny-Theft,2142
+2020,8,Motor Vehicle Theft,Autos,630
+2020,8,Motor Vehicle Theft,Other vehicles,72
+2020,8,Motor Vehicle Theft,Trucks and buses,225
+2020,8,Rape,Attempted forcible rape,6
+2020,8,Rape,Rape by force,69
+2020,8,Robbery,Firearm,50
+2020,8,Robbery,Knife/cutting instrument,18
+2020,8,Robbery,Other dangerous weapon,38
+2020,8,Robbery,Strong-arm,135
+2020,9,Aggravated Assault,Firearm,284
+2020,9,Aggravated Assault,Hands/feet,251
+2020,9,Aggravated Assault,Knife/cutting instrument,96
+2020,9,Aggravated Assault,Other dangerous weapon,230
+2020,9,Assault,Other assaults-simple,1248
+2020,9,Burglary,Attempted forcible entry,35
+2020,9,Burglary,Forcible entry,313
+2020,9,Burglary,Unlawful entry-No force,146
+2020,9,Criminal Homicide,Murder,15
+2020,9,Larceny-Theft,Larceny-Theft,1917
+2020,9,Motor Vehicle Theft,Autos,593
+2020,9,Motor Vehicle Theft,Other vehicles,68
+2020,9,Motor Vehicle Theft,Trucks and buses,238
+2020,9,Rape,Attempted forcible rape,6
+2020,9,Rape,Rape by force,60
+2020,9,Robbery,Firearm,60
+2020,9,Robbery,Knife/cutting instrument,18
+2020,9,Robbery,Other dangerous weapon,36
+2020,9,Robbery,Strong-arm,108
+2020,10,Aggravated Assault,Firearm,321
+2020,10,Aggravated Assault,Hands/feet,232
+2020,10,Aggravated Assault,Knife/cutting instrument,110
+2020,10,Aggravated Assault,Other dangerous weapon,255
+2020,10,Assault,Other assaults-simple,1341
+2020,10,Burglary,Attempted forcible entry,38
+2020,10,Burglary,Forcible entry,359
+2020,10,Burglary,Unlawful entry-No force,180
+2020,10,Criminal Homicide,Murder,26
+2020,10,Larceny-Theft,Larceny-Theft,2323
+2020,10,Motor Vehicle Theft,Autos,767
+2020,10,Motor Vehicle Theft,Other vehicles,77
+2020,10,Motor Vehicle Theft,Trucks and buses,266
+2020,10,Rape,Attempted forcible rape,4
+2020,10,Rape,Rape by force,75
+2020,10,Robbery,Firearm,69
+2020,10,Robbery,Knife/cutting instrument,27
+2020,10,Robbery,Strong-arm,151
+2020,11,Aggravated Assault,Firearm,242
+2020,11,Aggravated Assault,Hands/feet,224
+2020,11,Aggravated Assault,Knife/cutting instrument,95
+2020,11,Aggravated Assault,Other dangerous weapon,195
+2020,11,Assault,Other assaults-simple,1156
+2020,11,Burglary,Attempted forcible entry,34
+2020,11,Burglary,Forcible entry,390
+2020,11,Burglary,Unlawful entry-No force,149
+2020,11,Criminal Homicide,Manslaughter,1
+2020,11,Criminal Homicide,Murder,16
+2020,11,Larceny-Theft,Larceny-Theft,2428
+2020,11,Motor Vehicle Theft,Autos,807
+2020,11,Motor Vehicle Theft,Other vehicles,64
+2020,11,Motor Vehicle Theft,Trucks and buses,340
+2020,11,Rape,Attempted forcible rape,7
+2020,11,Rape,Rape by force,51
+2020,11,Robbery,Firearm,86
+2020,11,Robbery,Knife/cutting instrument,16
+2020,11,Robbery,Other dangerous weapon,23
+2020,11,Robbery,Strong-arm,114
+2020,12,Aggravated Assault,Firearm,237
+2020,12,Aggravated Assault,Hands/feet,179
+2020,12,Aggravated Assault,Knife/cutting instrument,101
+2020,12,Aggravated Assault,Other dangerous weapon,166
+2020,12,Assault,Other assaults-simple,1183
+2020,12,Burglary,Attempted forcible entry,38
+2020,12,Burglary,Forcible entry,446
+2020,12,Burglary,Unlawful entry-No force,160
+2020,12,Criminal Homicide,Murder,21
+2020,12,Larceny-Theft,Larceny-Theft,2521
+2020,12,Motor Vehicle Theft,Autos,879
+2020,12,Motor Vehicle Theft,Other vehicles,73
+2020,12,Motor Vehicle Theft,Trucks and buses,397
+2020,12,Rape,Attempted forcible rape,2
+2020,12,Rape,Rape by force,47
+2020,12,Robbery,Firearm,105
+2020,12,Robbery,Knife/cutting instrument,22
+2020,12,Robbery,Other dangerous weapon,42
+2020,12,Robbery,Strong-arm,99
+2021,1,Aggravated Assault,Firearm,261
+2021,1,Aggravated Assault,Hands/feet,196
+2021,1,Aggravated Assault,Knife/cutting instrument,103
+2021,1,Aggravated Assault,Other dangerous weapon,198
+2021,1,Assault,Other assaults-simple,1148
+2021,1,Burglary,Attempted forcible entry,43
+2021,1,Burglary,Forcible entry,477
+2021,1,Burglary,Unlawful entry-No force,173
+2021,1,Criminal Homicide,Murder,28
+2021,1,Larceny-Theft,Larceny-Theft,2659
+2021,1,Motor Vehicle Theft,Autos,984
+2021,1,Motor Vehicle Theft,Other vehicles,101
+2021,1,Motor Vehicle Theft,Trucks and buses,433
+2021,1,Rape,Attempted forcible rape,2
+2021,1,Rape,Rape by force,58
+2021,1,Robbery,Firearm,113
+2021,1,Robbery,Knife/cutting instrument,16
+2021,1,Robbery,Other dangerous weapon,49
+2021,1,Robbery,Strong-arm,126
+2021,2,Aggravated Assault,Firearm,233
+2021,2,Aggravated Assault,Hands/feet,174
+2021,2,Aggravated Assault,Knife/cutting instrument,111
+2021,2,Aggravated Assault,Other dangerous weapon,183
+2021,2,Assault,Other assaults-simple,1103
+2021,2,Burglary,Attempted forcible entry,33
+2021,2,Burglary,Forcible entry,413
+2021,2,Burglary,Unlawful entry-No force,161
+2021,2,Criminal Homicide,Murder,32
+2021,2,Larceny-Theft,Larceny-Theft,2340
+2021,2,Motor Vehicle Theft,Autos,749
+2021,2,Motor Vehicle Theft,Other vehicles,99
+2021,2,Motor Vehicle Theft,Trucks and buses,424
+2021,2,Rape,Attempted forcible rape,7
+2021,2,Rape,Rape by force,66
+2021,2,Robbery,Firearm,66
+2021,2,Robbery,Knife/cutting instrument,23
+2021,2,Robbery,Other dangerous weapon,38
+2021,2,Robbery,Strong-arm,107
+2021,3,Aggravated Assault,Firearm,226
+2021,3,Aggravated Assault,Hands/feet,219
+2021,3,Aggravated Assault,Knife/cutting instrument,118
+2021,3,Aggravated Assault,Other dangerous weapon,174
+2021,3,Assault,Other assaults-simple,1205
+2021,3,Burglary,Attempted forcible entry,50
+2021,3,Burglary,Forcible entry,398
+2021,3,Burglary,Unlawful entry-No force,142
+2021,3,Criminal Homicide,Murder,22
+2021,3,Larceny-Theft,Larceny-Theft,2490
+2021,3,Motor Vehicle Theft,Autos,774
+2021,3,Motor Vehicle Theft,Other vehicles,68
+2021,3,Motor Vehicle Theft,Trucks and buses,415
+2021,3,Rape,Attempted forcible rape,3
+2021,3,Rape,Rape by force,90
+2021,3,Robbery,Firearm,90
+2021,3,Robbery,Knife/cutting instrument,24
+2021,3,Robbery,Other dangerous weapon,51
+2021,3,Robbery,Strong-arm,117
+2021,4,Aggravated Assault,Firearm,246
+2021,4,Aggravated Assault,Hands/feet,238
+2021,4,Aggravated Assault,Knife/cutting instrument,102
+2021,4,Aggravated Assault,Other dangerous weapon,196
+2021,4,Assault,Other assaults-simple,1159
+2021,4,Burglary,Attempted forcible entry,37
+2021,4,Burglary,Forcible entry,380
+2021,4,Burglary,Unlawful entry-No force,147
+2021,4,Criminal Homicide,Manslaughter,2
+2021,4,Criminal Homicide,Murder,25
+2021,4,Larceny-Theft,Larceny-Theft,2209
+2021,4,Motor Vehicle Theft,Autos,718
+2021,4,Motor Vehicle Theft,Other vehicles,87
+2021,4,Motor Vehicle Theft,Trucks and buses,371
+2021,4,Rape,Attempted forcible rape,5
+2021,4,Rape,Rape by force,75
+2021,4,Robbery,Firearm,59
+2021,4,Robbery,Knife/cutting instrument,25
+2021,4,Robbery,Other dangerous weapon,24
+2021,4,Robbery,Strong-arm,94
+2021,5,Aggravated Assault,Firearm,300
+2021,5,Aggravated Assault,Hands/feet,244
+2021,5,Aggravated Assault,Knife/cutting instrument,119
+2021,5,Aggravated Assault,Other dangerous weapon,179
+2021,5,Assault,Other assaults-simple,1327
+2021,5,Burglary,Attempted forcible entry,39
+2021,5,Burglary,Forcible entry,390
+2021,5,Burglary,Unlawful entry-No force,162
+2021,5,Criminal Homicide,Murder,22
+2021,5,Larceny-Theft,Larceny-Theft,2434
+2021,5,Motor Vehicle Theft,Autos,817
+2021,5,Motor Vehicle Theft,Other vehicles,73
+2021,5,Motor Vehicle Theft,Trucks and buses,368
+2021,5,Rape,Attempted forcible rape,4
+2021,5,Rape,Rape by force,58
+2021,5,Robbery,Firearm,64
+2021,5,Robbery,Knife/cutting instrument,21
+2021,5,Robbery,Other dangerous weapon,33
+2021,5,Robbery,Strong-arm,104
+2021,6,Aggravated Assault,Firearm,251
+2021,6,Aggravated Assault,Hands/feet,249
+2021,6,Aggravated Assault,Knife/cutting instrument,102
+2021,6,Aggravated Assault,Other dangerous weapon,203
+2021,6,Assault,Other assaults-simple,1118
+2021,6,Burglary,Attempted forcible entry,22
+2021,6,Burglary,Forcible entry,364
+2021,6,Burglary,Unlawful entry-No force,165
+2021,6,Criminal Homicide,Murder,22
+2021,6,Larceny-Theft,Larceny-Theft,2229
+2021,6,Motor Vehicle Theft,Autos,770
+2021,6,Motor Vehicle Theft,Other vehicles,83
+2021,6,Motor Vehicle Theft,Trucks and buses,337
+2021,6,Rape,Attempted forcible rape,4
+2021,6,Rape,Rape by force,54
+2021,6,Robbery,Firearm,72
+2021,6,Robbery,Knife/cutting instrument,22
+2021,6,Robbery,Other dangerous weapon,42
+2021,6,Robbery,Strong-arm,108
+2021,7,Aggravated Assault,Firearm,243
+2021,7,Aggravated Assault,Hands/feet,291
+2021,7,Aggravated Assault,Knife/cutting instrument,112
+2021,7,Aggravated Assault,Other dangerous weapon,220
+2021,7,Assault,Other assaults-simple,1368
+2021,7,Burglary,Attempted forcible entry,41
+2021,7,Burglary,Forcible entry,425
+2021,7,Burglary,Unlawful entry-No force,174
+2021,7,Criminal Homicide,Murder,25
+2021,7,Larceny-Theft,Larceny-Theft,2339
+2021,7,Motor Vehicle Theft,Autos,838
+2021,7,Motor Vehicle Theft,Other vehicles,79
+2021,7,Motor Vehicle Theft,Trucks and buses,342
+2021,7,Rape,Attempted forcible rape,-2
+2021,7,Rape,Rape by force,65
+2021,7,Robbery,Firearm,80
+2021,7,Robbery,Knife/cutting instrument,18
+2021,7,Robbery,Other dangerous weapon,30
+2021,7,Robbery,Strong-arm,160
+2021,8,Aggravated Assault,Firearm,292
+2021,8,Aggravated Assault,Hands/feet,298
+2021,8,Aggravated Assault,Knife/cutting instrument,109
+2021,8,Aggravated Assault,Other dangerous weapon,193
+2021,8,Assault,Other assaults-simple,1378
+2021,8,Burglary,Attempted forcible entry,38
+2021,8,Burglary,Forcible entry,439
+2021,8,Burglary,Unlawful entry-No force,187
+2021,8,Criminal Homicide,Murder,20
+2021,8,Larceny-Theft,Larceny-Theft,2248
+2021,8,Motor Vehicle Theft,Autos,876
+2021,8,Motor Vehicle Theft,Other vehicles,97
+2021,8,Motor Vehicle Theft,Trucks and buses,339
+2021,8,Rape,Attempted forcible rape,4
+2021,8,Rape,Rape by force,64
+2021,8,Robbery,Firearm,90
+2021,8,Robbery,Knife/cutting instrument,31
+2021,8,Robbery,Other dangerous weapon,40
+2021,8,Robbery,Strong-arm,147
+2021,9,Aggravated Assault,Firearm,218
+2021,9,Aggravated Assault,Hands/feet,244
+2021,9,Aggravated Assault,Knife/cutting instrument,87
+2021,9,Aggravated Assault,Other dangerous weapon,216
+2021,9,Assault,Other assaults-simple,1352
+2021,9,Burglary,Attempted forcible entry,32
+2021,9,Burglary,Forcible entry,429
+2021,9,Burglary,Unlawful entry-No force,167
+2021,9,Criminal Homicide,Murder,18
+2021,9,Larceny-Theft,Larceny-Theft,2236
+2021,9,Motor Vehicle Theft,Autos,784
+2021,9,Motor Vehicle Theft,Other vehicles,68
+2021,9,Motor Vehicle Theft,Trucks and buses,295
+2021,9,Rape,Attempted forcible rape,3
+2021,9,Rape,Rape by force,58
+2021,9,Robbery,Firearm,64
+2021,9,Robbery,Knife/cutting instrument,16
+2021,9,Robbery,Other dangerous weapon,40
+2021,9,Robbery,Strong-arm,127
+2021,10,Aggravated Assault,Firearm,237
+2021,10,Aggravated Assault,Hands/feet,284
+2021,10,Aggravated Assault,Knife/cutting instrument,120
+2021,10,Aggravated Assault,Other dangerous weapon,228
+2021,10,Assault,Other assaults-simple,1400
+2021,10,Burglary,Attempted forcible entry,36
+2021,10,Burglary,Forcible entry,497
+2021,10,Burglary,Unlawful entry-No force,201
+2021,10,Criminal Homicide,Murder,20
+2021,10,Larceny-Theft,Larceny-Theft,2618
+2021,10,Motor Vehicle Theft,Autos,900
+2021,10,Motor Vehicle Theft,Other vehicles,100
+2021,10,Motor Vehicle Theft,Trucks and buses,356
+2021,10,Rape,Attempted forcible rape,6
+2021,10,Rape,Rape by force,71
+2021,10,Robbery,Firearm,89
+2021,10,Robbery,Knife/cutting instrument,17
+2021,10,Robbery,Other dangerous weapon,29
+2021,10,Robbery,Strong-arm,153
+2021,11,Aggravated Assault,Firearm,241
+2021,11,Aggravated Assault,Hands/feet,221
+2021,11,Aggravated Assault,Knife/cutting instrument,105
+2021,11,Aggravated Assault,Other dangerous weapon,154
+2021,11,Assault,Other assaults-simple,1183
+2021,11,Burglary,Attempted forcible entry,40
+2021,11,Burglary,Forcible entry,534
+2021,11,Burglary,Unlawful entry-No force,143
+2021,11,Criminal Homicide,Murder,27
+2021,11,Larceny-Theft,Larceny-Theft,2549
+2021,11,Motor Vehicle Theft,Autos,934
+2021,11,Motor Vehicle Theft,Other vehicles,77
+2021,11,Motor Vehicle Theft,Trucks and buses,344
+2021,11,Rape,Attempted forcible rape,2
+2021,11,Rape,Rape by force,64
+2021,11,Robbery,Firearm,98
+2021,11,Robbery,Knife/cutting instrument,22
+2021,11,Robbery,Other dangerous weapon,34
+2021,11,Robbery,Strong-arm,137
+2021,12,Aggravated Assault,Firearm,231
+2021,12,Aggravated Assault,Hands/feet,209
+2021,12,Aggravated Assault,Knife/cutting instrument,72
+2021,12,Aggravated Assault,Other dangerous weapon,166
+2021,12,Assault,Other assaults-simple,1092
+2021,12,Burglary,Attempted forcible entry,47
+2021,12,Burglary,Forcible entry,559
+2021,12,Burglary,Unlawful entry-No force,152
+2021,12,Criminal Homicide,Murder,18
+2021,12,Larceny-Theft,Larceny-Theft,2687
+2021,12,Motor Vehicle Theft,Autos,995
+2021,12,Motor Vehicle Theft,Other vehicles,87
+2021,12,Motor Vehicle Theft,Trucks and buses,409
+2021,12,Rape,Attempted forcible rape,6
+2021,12,Rape,Rape by force,42
+2021,12,Robbery,Firearm,115
+2021,12,Robbery,Knife/cutting instrument,23
+2021,12,Robbery,Other dangerous weapon,49
+2021,12,Robbery,Strong-arm,140
+2022,1,Aggravated Assault,Firearm,292
+2022,1,Aggravated Assault,Hands/feet,233
+2022,1,Aggravated Assault,Knife/cutting instrument,113
+2022,1,Aggravated Assault,Other dangerous weapon,179
+2022,1,Assault,Other assaults-simple,1185
+2022,1,Burglary,Attempted forcible entry,52
+2022,1,Burglary,Forcible entry,591
+2022,1,Burglary,Unlawful entry-No force,165
+2022,1,Criminal Homicide,Murder,20
+2022,1,Larceny-Theft,Larceny-Theft,2494
+2022,1,Motor Vehicle Theft,Autos,927
+2022,1,Motor Vehicle Theft,Other vehicles,92
+2022,1,Motor Vehicle Theft,Trucks and buses,324
+2022,1,Rape,Attempted forcible rape,1
+2022,1,Rape,Rape by force,55
+2022,1,Robbery,Firearm,112
+2022,1,Robbery,Knife/cutting instrument,25
+2022,1,Robbery,Other dangerous weapon,33
+2022,1,Robbery,Strong-arm,115
+2022,2,Aggravated Assault,Firearm,189
+2022,2,Aggravated Assault,Hands/feet,279
+2022,2,Aggravated Assault,Knife/cutting instrument,79
+2022,2,Aggravated Assault,Other dangerous weapon,153
+2022,2,Assault,Other assaults-simple,1135
+2022,2,Burglary,Attempted forcible entry,43
+2022,2,Burglary,Forcible entry,492
+2022,2,Burglary,Unlawful entry-No force,144
+2022,2,Criminal Homicide,Murder,11
+2022,2,Larceny-Theft,Larceny-Theft,2421
+2022,2,Motor Vehicle Theft,Autos,743
+2022,2,Motor Vehicle Theft,Other vehicles,78
+2022,2,Motor Vehicle Theft,Trucks and buses,287
+2022,2,Rape,Attempted forcible rape,4
+2022,2,Rape,Rape by force,79
+2022,2,Robbery,Firearm,103
+2022,2,Robbery,Knife/cutting instrument,23
+2022,2,Robbery,Other dangerous weapon,35
+2022,2,Robbery,Strong-arm,149
+2022,3,Aggravated Assault,Firearm,261
+2022,3,Aggravated Assault,Hands/feet,319
+2022,3,Aggravated Assault,Knife/cutting instrument,130
+2022,3,Aggravated Assault,Other dangerous weapon,223
+2022,3,Assault,Other assaults-simple,1213
+2022,3,Burglary,Attempted forcible entry,44
+2022,3,Burglary,Forcible entry,545
+2022,3,Burglary,Unlawful entry-No force,170
+2022,3,Criminal Homicide,Murder,20
+2022,3,Larceny-Theft,Larceny-Theft,2601
+2022,3,Motor Vehicle Theft,Autos,932
+2022,3,Motor Vehicle Theft,Other vehicles,89
+2022,3,Motor Vehicle Theft,Trucks and buses,322
+2022,3,Rape,Attempted forcible rape,6
+2022,3,Rape,Rape by force,55
+2022,3,Robbery,Firearm,124
+2022,3,Robbery,Knife/cutting instrument,29
+2022,3,Robbery,Other dangerous weapon,31
+2022,3,Robbery,Strong-arm,135
+2022,4,Aggravated Assault,Firearm,287
+2022,4,Aggravated Assault,Hands/feet,325
+2022,4,Aggravated Assault,Knife/cutting instrument,125
+2022,4,Aggravated Assault,Other dangerous weapon,212
+2022,4,Assault,Other assaults-simple,1390
+2022,4,Burglary,Attempted forcible entry,42
+2022,4,Burglary,Forcible entry,545
+2022,4,Burglary,Unlawful entry-No force,198
+2022,4,Criminal Homicide,Murder,14
+2022,4,Larceny-Theft,Larceny-Theft,2671
+2022,4,Motor Vehicle Theft,Autos,894
+2022,4,Motor Vehicle Theft,Other vehicles,72
+2022,4,Motor Vehicle Theft,Trucks and buses,282
+2022,4,Rape,Attempted forcible rape,2
+2022,4,Rape,Rape by force,71
+2022,4,Robbery,Firearm,97
+2022,4,Robbery,Knife/cutting instrument,21
+2022,4,Robbery,Other dangerous weapon,42
+2022,4,Robbery,Strong-arm,140
+2022,5,Aggravated Assault,Firearm,238
+2022,5,Aggravated Assault,Hands/feet,291
+2022,5,Aggravated Assault,Knife/cutting instrument,103
+2022,5,Aggravated Assault,Other dangerous weapon,218
+2022,5,Assault,Other assaults-simple,1400
+2022,5,Burglary,Attempted forcible entry,59
+2022,5,Burglary,Forcible entry,665
+2022,5,Burglary,Unlawful entry-No force,212
+2022,5,Criminal Homicide,Manslaughter,3
+2022,5,Criminal Homicide,Murder,13
+2022,5,Larceny-Theft,Larceny-Theft,2741
+2022,5,Motor Vehicle Theft,Autos,907
+2022,5,Motor Vehicle Theft,Other vehicles,87
+2022,5,Motor Vehicle Theft,Trucks and buses,271
+2022,5,Rape,Attempted forcible rape,13
+2022,5,Rape,Rape by force,70
+2022,5,Robbery,Firearm,102
+2022,5,Robbery,Knife/cutting instrument,34
+2022,5,Robbery,Other dangerous weapon,50
+2022,5,Robbery,Strong-arm,145
+2022,6,Aggravated Assault,Firearm,225
+2022,6,Aggravated Assault,Hands/feet,281
+2022,6,Aggravated Assault,Knife/cutting instrument,117
+2022,6,Aggravated Assault,Other dangerous weapon,233
+2022,6,Assault,Other assaults-simple,1554
+2022,6,Burglary,Attempted forcible entry,57
+2022,6,Burglary,Forcible entry,676
+2022,6,Burglary,Unlawful entry-No force,190
+2022,6,Criminal Homicide,Manslaughter,1
+2022,6,Criminal Homicide,Murder,15
+2022,6,Larceny-Theft,Larceny-Theft,2745
+2022,6,Motor Vehicle Theft,Autos,824
+2022,6,Motor Vehicle Theft,Other vehicles,94
+2022,6,Motor Vehicle Theft,Trucks and buses,245
+2022,6,Rape,Attempted forcible rape,4
+2022,6,Rape,Rape by force,65
+2022,6,Robbery,Firearm,89
+2022,6,Robbery,Knife/cutting instrument,30
+2022,6,Robbery,Other dangerous weapon,47
+2022,6,Robbery,Strong-arm,157
+2022,7,Aggravated Assault,Firearm,302
+2022,7,Aggravated Assault,Hands/feet,308
+2022,7,Aggravated Assault,Knife/cutting instrument,139
+2022,7,Aggravated Assault,Other dangerous weapon,238
+2022,7,Assault,Other assaults-simple,1549
+2022,7,Burglary,Attempted forcible entry,63
+2022,7,Burglary,Forcible entry,775
+2022,7,Burglary,Unlawful entry-No force,193
+2022,7,Criminal Homicide,Manslaughter,-4
+2022,7,Criminal Homicide,Murder,15
+2022,7,Larceny-Theft,Larceny-Theft,3093
+2022,7,Motor Vehicle Theft,Autos,911
+2022,7,Motor Vehicle Theft,Other vehicles,128
+2022,7,Motor Vehicle Theft,Trucks and buses,263
+2022,7,Rape,Attempted forcible rape,7
+2022,7,Rape,Rape by force,60
+2022,7,Robbery,Firearm,121
+2022,7,Robbery,Knife/cutting instrument,31
+2022,7,Robbery,Other dangerous weapon,52
+2022,7,Robbery,Strong-arm,213
+2022,8,Aggravated Assault,Firearm,293
+2022,8,Aggravated Assault,Hands/feet,356
+2022,8,Aggravated Assault,Knife/cutting instrument,136
+2022,8,Aggravated Assault,Other dangerous weapon,261
+2022,8,Assault,Other assaults-simple,1543
+2022,8,Burglary,Attempted forcible entry,59
+2022,8,Burglary,Forcible entry,654
+2022,8,Burglary,Unlawful entry-No force,213
+2022,8,Criminal Homicide,Murder,19
+2022,8,Larceny-Theft,Larceny-Theft,2985
+2022,8,Motor Vehicle Theft,Autos,1010
+2022,8,Motor Vehicle Theft,Other vehicles,108
+2022,8,Motor Vehicle Theft,Trucks and buses,307
+2022,8,Rape,Attempted forcible rape,6
+2022,8,Rape,Rape by force,65
+2022,8,Robbery,Firearm,112
+2022,8,Robbery,Knife/cutting instrument,31
+2022,8,Robbery,Other dangerous weapon,43
+2022,8,Robbery,Strong-arm,198
+2022,9,Aggravated Assault,Firearm,273
+2022,9,Aggravated Assault,Hands/feet,342
+2022,9,Aggravated Assault,Knife/cutting instrument,128
+2022,9,Aggravated Assault,Other dangerous weapon,249
+2022,9,Assault,Other assaults-simple,1562
+2022,9,Burglary,Attempted forcible entry,59
+2022,9,Burglary,Forcible entry,569
+2022,9,Burglary,Unlawful entry-No force,194
+2022,9,Criminal Homicide,Murder,19
+2022,9,Larceny-Theft,Larceny-Theft,2522
+2022,9,Motor Vehicle Theft,Autos,939
+2022,9,Motor Vehicle Theft,Other vehicles,84
+2022,9,Motor Vehicle Theft,Trucks and buses,207
+2022,9,Rape,Attempted forcible rape,5
+2022,9,Rape,Rape by force,71
+2022,9,Robbery,Firearm,107
+2022,9,Robbery,Knife/cutting instrument,30
+2022,9,Robbery,Other dangerous weapon,44
+2022,9,Robbery,Strong-arm,164
+2022,10,Aggravated Assault,Firearm,252
+2022,10,Aggravated Assault,Hands/feet,312
+2022,10,Aggravated Assault,Knife/cutting instrument,131
+2022,10,Aggravated Assault,Other dangerous weapon,252
+2022,10,Assault,Other assaults-simple,1553
+2022,10,Burglary,Attempted forcible entry,57
+2022,10,Burglary,Forcible entry,658
+2022,10,Burglary,Unlawful entry-No force,200
+2022,10,Criminal Homicide,Murder,20
+2022,10,Larceny-Theft,Larceny-Theft,2867
+2022,10,Motor Vehicle Theft,Autos,1013
+2022,10,Motor Vehicle Theft,Other vehicles,125
+2022,10,Motor Vehicle Theft,Trucks and buses,237
+2022,10,Rape,Attempted forcible rape,1
+2022,10,Rape,Rape by force,63
+2022,10,Robbery,Firearm,108
+2022,10,Robbery,Knife/cutting instrument,20
+2022,10,Robbery,Other dangerous weapon,48
+2022,10,Robbery,Strong-arm,170
+2022,11,Aggravated Assault,Firearm,212
+2022,11,Aggravated Assault,Hands/feet,297
+2022,11,Aggravated Assault,Knife/cutting instrument,98
+2022,11,Aggravated Assault,Other dangerous weapon,205
+2022,11,Assault,Other assaults-simple,1336
+2022,11,Burglary,Attempted forcible entry,50
+2022,11,Burglary,Forcible entry,639
+2022,11,Burglary,Unlawful entry-No force,208
+2022,11,Criminal Homicide,Murder,12
+2022,11,Larceny-Theft,Larceny-Theft,2755
+2022,11,Motor Vehicle Theft,Autos,880
+2022,11,Motor Vehicle Theft,Other vehicles,92
+2022,11,Motor Vehicle Theft,Trucks and buses,208
+2022,11,Rape,Attempted forcible rape,7
+2022,11,Rape,Rape by force,49
+2022,11,Robbery,Firearm,79
+2022,11,Robbery,Knife/cutting instrument,25
+2022,11,Robbery,Other dangerous weapon,43
+2022,11,Robbery,Strong-arm,161
+2022,12,Aggravated Assault,Firearm,203
+2022,12,Aggravated Assault,Hands/feet,275
+2022,12,Aggravated Assault,Knife/cutting instrument,106
+2022,12,Aggravated Assault,Other dangerous weapon,217
+2022,12,Assault,Other assaults-simple,1321
+2022,12,Burglary,Attempted forcible entry,66
+2022,12,Burglary,Forcible entry,674
+2022,12,Burglary,Unlawful entry-No force,198
+2022,12,Criminal Homicide,Murder,17
+2022,12,Larceny-Theft,Larceny-Theft,2983
+2022,12,Motor Vehicle Theft,Autos,945
+2022,12,Motor Vehicle Theft,Other vehicles,92
+2022,12,Motor Vehicle Theft,Trucks and buses,252
+2022,12,Rape,Attempted forcible rape,4
+2022,12,Rape,Rape by force,55
+2022,12,Robbery,Firearm,101
+2022,12,Robbery,Knife/cutting instrument,20
+2022,12,Robbery,Other dangerous weapon,36
+2022,12,Robbery,Strong-arm,176
+2023,1,Aggravated Assault,Firearm,219
+2023,1,Aggravated Assault,Hands/feet,292
+2023,1,Aggravated Assault,Knife/cutting instrument,97
+2023,1,Aggravated Assault,Other dangerous weapon,204
+2023,1,Assault,Other assaults-simple,1375
+2023,1,Burglary,Attempted forcible entry,45
+2023,1,Burglary,Forcible entry,661
+2023,1,Burglary,Unlawful entry-No force,195
+2023,1,Criminal Homicide,Murder,12
+2023,1,Larceny-Theft,Larceny-Theft,2871
+2023,1,Motor Vehicle Theft,Autos,988
+2023,1,Motor Vehicle Theft,Other vehicles,118
+2023,1,Motor Vehicle Theft,Trucks and buses,232
+2023,1,Rape,Attempted forcible rape,9
+2023,1,Rape,Rape by force,63
+2023,1,Robbery,Firearm,96
+2023,1,Robbery,Knife/cutting instrument,23
+2023,1,Robbery,Other dangerous weapon,36
+2023,1,Robbery,Strong-arm,158
+2023,2,Aggravated Assault,Firearm,177
+2023,2,Aggravated Assault,Hands/feet,284
+2023,2,Aggravated Assault,Knife/cutting instrument,88
+2023,2,Aggravated Assault,Other dangerous weapon,185
+2023,2,Assault,Other assaults-simple,1317
+2023,2,Burglary,Attempted forcible entry,36
+2023,2,Burglary,Forcible entry,537
+2023,2,Burglary,Unlawful entry-No force,158
+2023,2,Criminal Homicide,Murder,13
+2023,2,Larceny-Theft,Larceny-Theft,2459
+2023,2,Motor Vehicle Theft,Autos,878
+2023,2,Motor Vehicle Theft,Other vehicles,98
+2023,2,Motor Vehicle Theft,Trucks and buses,234
+2023,2,Rape,Attempted forcible rape,6
+2023,2,Rape,Rape by force,53
+2023,2,Robbery,Firearm,96
+2023,2,Robbery,Knife/cutting instrument,22
+2023,2,Robbery,Strong-arm,136
+2023,3,Aggravated Assault,Firearm,220
+2023,3,Aggravated Assault,Hands/feet,316
+2023,3,Aggravated Assault,Knife/cutting instrument,114
+2023,3,Aggravated Assault,Other dangerous weapon,209
+2023,3,Assault,Other assaults-simple,1354
+2023,3,Burglary,Attempted forcible entry,55
+2023,3,Burglary,Forcible entry,613
+2023,3,Burglary,Unlawful entry-No force,191
+2023,3,Criminal Homicide,Murder,16
+2023,3,Larceny-Theft,Larceny-Theft,2543
+2023,3,Motor Vehicle Theft,Autos,990
+2023,3,Motor Vehicle Theft,Other vehicles,99
+2023,3,Motor Vehicle Theft,Trucks and buses,260
+2023,3,Rape,Attempted forcible rape,6
+2023,3,Rape,Rape by force,56
+2023,3,Robbery,Firearm,87
+2023,3,Robbery,Knife/cutting instrument,19
+2023,3,Robbery,Other dangerous weapon,29
+2023,3,Robbery,Strong-arm,148
+2023,4,Aggravated Assault,Firearm,238
+2023,4,Aggravated Assault,Hands/feet,292
+2023,4,Aggravated Assault,Knife/cutting instrument,123
+2023,4,Aggravated Assault,Other dangerous weapon,220
+2023,4,Assault,Other assaults-simple,1398
+2023,4,Burglary,Attempted forcible entry,49
+2023,4,Burglary,Forcible entry,590
+2023,4,Burglary,Unlawful entry-No force,160
+2023,4,Criminal Homicide,Murder,19
+2023,4,Larceny-Theft,Larceny-Theft,2597
+2023,4,Motor Vehicle Theft,Autos,935
+2023,4,Motor Vehicle Theft,Other vehicles,70
+2023,4,Motor Vehicle Theft,Trucks and buses,215
+2023,4,Rape,Attempted forcible rape,6
+2023,4,Rape,Rape by force,61
+2023,4,Robbery,Firearm,104
+2023,4,Robbery,Knife/cutting instrument,20
+2023,4,Robbery,Other dangerous weapon,31
+2023,4,Robbery,Strong-arm,170
+2023,5,Aggravated Assault,Firearm,224
+2023,5,Aggravated Assault,Hands/feet,310
+2023,5,Aggravated Assault,Knife/cutting instrument,127
+2023,5,Aggravated Assault,Other dangerous weapon,224
+2023,5,Assault,Other assaults-simple,1440
+2023,5,Burglary,Attempted forcible entry,46
+2023,5,Burglary,Forcible entry,565
+2023,5,Burglary,Unlawful entry-No force,197
+2023,5,Criminal Homicide,Murder,14
+2023,5,Larceny-Theft,Larceny-Theft,2816
+2023,5,Motor Vehicle Theft,Autos,955
+2023,5,Motor Vehicle Theft,Other vehicles,106
+2023,5,Motor Vehicle Theft,Trucks and buses,257
+2023,5,Rape,Attempted forcible rape,3
+2023,5,Rape,Rape by force,49
+2023,5,Robbery,Firearm,103
+2023,5,Robbery,Knife/cutting instrument,20
+2023,5,Robbery,Other dangerous weapon,43
+2023,5,Robbery,Strong-arm,200
+2023,6,Aggravated Assault,Firearm,189
+2023,6,Aggravated Assault,Hands/feet,314
+2023,6,Aggravated Assault,Knife/cutting instrument,124
+2023,6,Aggravated Assault,Other dangerous weapon,217
+2023,6,Assault,Other assaults-simple,1324
+2023,6,Burglary,Attempted forcible entry,46
+2023,6,Burglary,Forcible entry,536
+2023,6,Burglary,Unlawful entry-No force,196
+2023,6,Criminal Homicide,Murder,17
+2023,6,Larceny-Theft,Larceny-Theft,2728
+2023,6,Motor Vehicle Theft,Autos,985
+2023,6,Motor Vehicle Theft,Other vehicles,75
+2023,6,Motor Vehicle Theft,Trucks and buses,247
+2023,6,Rape,Attempted forcible rape,6
+2023,6,Rape,Rape by force,63
+2023,6,Robbery,Firearm,87
+2023,6,Robbery,Knife/cutting instrument,25
+2023,6,Robbery,Other dangerous weapon,42
+2023,6,Robbery,Strong-arm,195
+2023,7,Aggravated Assault,Firearm,218
+2023,7,Aggravated Assault,Hands/feet,312
+2023,7,Aggravated Assault,Knife/cutting instrument,113
+2023,7,Aggravated Assault,Other dangerous weapon,232
+2023,7,Assault,Other assaults-simple,1313
+2023,7,Burglary,Attempted forcible entry,45
+2023,7,Burglary,Forcible entry,610
+2023,7,Burglary,Unlawful entry-No force,194
+2023,7,Criminal Homicide,Murder,20
+2023,7,Larceny-Theft,Larceny-Theft,2623
+2023,7,Motor Vehicle Theft,Autos,1067
+2023,7,Motor Vehicle Theft,Other vehicles,118
+2023,7,Motor Vehicle Theft,Trucks and buses,243
+2023,7,Rape,Attempted forcible rape,2
+2023,7,Rape,Rape by force,81
+2023,7,Robbery,Firearm,82
+2023,7,Robbery,Knife/cutting instrument,25
+2023,7,Robbery,Other dangerous weapon,48
+2023,7,Robbery,Strong-arm,173
+2023,8,Aggravated Assault,Firearm,200
+2023,8,Aggravated Assault,Hands/feet,264
+2023,8,Aggravated Assault,Knife/cutting instrument,121
+2023,8,Aggravated Assault,Other dangerous weapon,269
+2023,8,Assault,Other assaults-simple,1311
+2023,8,Burglary,Attempted forcible entry,56
+2023,8,Burglary,Forcible entry,585
+2023,8,Burglary,Unlawful entry-No force,212
+2023,8,Criminal Homicide,Murder,23
+2023,8,Larceny-Theft,Larceny-Theft,2738
+2023,8,Motor Vehicle Theft,Autos,996
+2023,8,Motor Vehicle Theft,Other vehicles,99
+2023,8,Motor Vehicle Theft,Trucks and buses,259
+2023,8,Rape,Attempted forcible rape,4
+2023,8,Rape,Rape by force,84
+2023,8,Robbery,Firearm,73
+2023,8,Robbery,Knife/cutting instrument,22
+2023,8,Robbery,Other dangerous weapon,40
+2023,8,Robbery,Strong-arm,170
+2023,9,Aggravated Assault,Firearm,228
+2023,9,Aggravated Assault,Hands/feet,274
+2023,9,Aggravated Assault,Knife/cutting instrument,131
+2023,9,Aggravated Assault,Other dangerous weapon,204
+2023,9,Assault,Other assaults-simple,1355
+2023,9,Burglary,Attempted forcible entry,56
+2023,9,Burglary,Forcible entry,618
+2023,9,Burglary,Unlawful entry-No force,168
+2023,9,Criminal Homicide,Murder,12
+2023,9,Larceny-Theft,Larceny-Theft,2589
+2023,9,Motor Vehicle Theft,Autos,956
+2023,9,Motor Vehicle Theft,Other vehicles,80
+2023,9,Motor Vehicle Theft,Trucks and buses,258
+2023,9,Rape,Attempted forcible rape,6
+2023,9,Rape,Rape by force,54
+2023,9,Robbery,Firearm,101
+2023,9,Robbery,Knife/cutting instrument,28
+2023,9,Robbery,Other dangerous weapon,47
+2023,9,Robbery,Strong-arm,184
+2023,10,Aggravated Assault,Firearm,290
+2023,10,Aggravated Assault,Hands/feet,343
+2023,10,Aggravated Assault,Knife/cutting instrument,153
+2023,10,Aggravated Assault,Other dangerous weapon,254
+2023,10,Assault,Other assaults-simple,1401
+2023,10,Burglary,Attempted forcible entry,61
+2023,10,Burglary,Forcible entry,756
+2023,10,Burglary,Unlawful entry-No force,226
+2023,10,Criminal Homicide,Murder,23
+2023,10,Larceny-Theft,Larceny-Theft,3263
+2023,10,Motor Vehicle Theft,Autos,1261
+2023,10,Motor Vehicle Theft,Other vehicles,108
+2023,10,Motor Vehicle Theft,Trucks and buses,381
+2023,10,Rape,Attempted forcible rape,6
+2023,10,Rape,Rape by force,65
+2023,10,Robbery,Firearm,121
+2023,10,Robbery,Knife/cutting instrument,24
+2023,10,Robbery,Other dangerous weapon,71
+2023,10,Robbery,Strong-arm,213
+2023,11,Aggravated Assault,Firearm,229
+2023,11,Aggravated Assault,Hands/feet,299
+2023,11,Aggravated Assault,Knife/cutting instrument,101
+2023,11,Aggravated Assault,Other dangerous weapon,171
+2023,11,Assault,Other assaults-simple,1094
+2023,11,Burglary,Attempted forcible entry,47
+2023,11,Burglary,Forcible entry,724
+2023,11,Burglary,Unlawful entry-No force,192
+2023,11,Criminal Homicide,Murder,19
+2023,11,Larceny-Theft,Larceny-Theft,2740
+2023,11,Motor Vehicle Theft,Autos,902
+2023,11,Motor Vehicle Theft,Other vehicles,85
+2023,11,Motor Vehicle Theft,Trucks and buses,293
+2023,11,Rape,Attempted forcible rape,8
+2023,11,Rape,Rape by force,54
+2023,11,Robbery,Firearm,110
+2023,11,Robbery,Knife/cutting instrument,20
+2023,11,Robbery,Other dangerous weapon,59
+2023,11,Robbery,Strong-arm,183
+2023,12,Aggravated Assault,Firearm,243
+2023,12,Aggravated Assault,Hands/feet,314
+2023,12,Aggravated Assault,Knife/cutting instrument,122
+2023,12,Aggravated Assault,Other dangerous weapon,232
+2023,12,Assault,Other assaults-simple,1479
+2023,12,Burglary,Attempted forcible entry,68
+2023,12,Burglary,Forcible entry,845
+2023,12,Burglary,Unlawful entry-No force,229
+2023,12,Criminal Homicide,Murder,25
+2023,12,Larceny-Theft,Larceny-Theft,3320
+2023,12,Motor Vehicle Theft,Autos,1155
+2023,12,Motor Vehicle Theft,Other vehicles,115
+2023,12,Motor Vehicle Theft,Trucks and buses,307
+2023,12,Rape,Attempted forcible rape,5
+2023,12,Rape,Rape by force,47
+2023,12,Robbery,Firearm,120
+2023,12,Robbery,Knife/cutting instrument,30
+2023,12,Robbery,Other dangerous weapon,65
+2023,12,Robbery,Strong-arm,217
+2024,1,Aggravated Assault,Firearm,249
+2024,1,Aggravated Assault,Hands/feet,230
+2024,1,Aggravated Assault,Knife/cutting instrument,110
+2024,1,Aggravated Assault,Other dangerous weapon,200
+2024,1,Assault,Other assaults-simple,1235
+2024,1,Burglary,Attempted forcible entry,44
+2024,1,Burglary,Forcible entry,709
+2024,1,Burglary,Unlawful entry-No force,202
+2024,1,Criminal Homicide,Manslaughter,1
+2024,1,Criminal Homicide,Murder,11
+2024,1,Larceny-Theft,Larceny-Theft,3008
+2024,1,Motor Vehicle Theft,Autos,1076
+2024,1,Motor Vehicle Theft,Other vehicles,99
+2024,1,Motor Vehicle Theft,Trucks and buses,378
+2024,1,Rape,Attempted forcible rape,5
+2024,1,Rape,Rape by force,48
+2024,1,Robbery,Firearm,112
+2024,1,Robbery,Knife/cutting instrument,22
+2024,1,Robbery,Other dangerous weapon,39
+2024,1,Robbery,Strong-arm,190
+2024,2,Aggravated Assault,Firearm,188
+2024,2,Aggravated Assault,Hands/feet,249
+2024,2,Aggravated Assault,Knife/cutting instrument,100
+2024,2,Aggravated Assault,Other dangerous weapon,158
+2024,2,Assault,Other assaults-simple,1218
+2024,2,Burglary,Attempted forcible entry,40
+2024,2,Burglary,Forcible entry,613
+2024,2,Burglary,Unlawful entry-No force,153
+2024,2,Criminal Homicide,Murder,11
+2024,2,Larceny-Theft,Larceny-Theft,2663
+2024,2,Motor Vehicle Theft,Autos,938
+2024,2,Motor Vehicle Theft,Other vehicles,87
+2024,2,Motor Vehicle Theft,Trucks and buses,319
+2024,2,Rape,Attempted forcible rape,3
+2024,2,Rape,Rape by force,65
+2024,2,Robbery,Firearm,105
+2024,2,Robbery,Knife/cutting instrument,26
+2024,2,Robbery,Other dangerous weapon,43
+2024,2,Robbery,Strong-arm,170
+2024,3,Aggravated Assault,Firearm,213
+2024,3,Aggravated Assault,Hands/feet,317
+2024,3,Aggravated Assault,Knife/cutting instrument,110
+2024,3,Aggravated Assault,Other dangerous weapon,171
+2024,3,Assault,Other assaults-simple,1289
+2024,3,Burglary,Attempted forcible entry,46
+2024,3,Burglary,Forcible entry,586
+2024,3,Burglary,Unlawful entry-No force,218
+2024,3,Criminal Homicide,Murder,9
+2024,3,Larceny-Theft,Larceny-Theft,2889
+2024,3,Motor Vehicle Theft,Autos,1090
+2024,3,Motor Vehicle Theft,Other vehicles,51
+2024,3,Motor Vehicle Theft,Trucks and buses,324
+2024,3,Rape,Attempted forcible rape,4
+2024,3,Rape,Rape by force,65
+2024,3,Robbery,Firearm,95
+2024,3,Robbery,Knife/cutting instrument,28
+2024,3,Robbery,Other dangerous weapon,47
+2024,3,Robbery,Strong-arm,215
+2024,4,Aggravated Assault,Firearm,271
+2024,4,Aggravated Assault,Hands/feet,312
+2024,4,Aggravated Assault,Knife/cutting instrument,91
+2024,4,Aggravated Assault,Other dangerous weapon,172
+2024,4,Assault,Other assaults-simple,1252
+2024,4,Burglary,Attempted forcible entry,48
+2024,4,Burglary,Forcible entry,656
+2024,4,Burglary,Unlawful entry-No force,180
+2024,4,Criminal Homicide,Murder,13
+2024,4,Larceny-Theft,Larceny-Theft,2744
+2024,4,Motor Vehicle Theft,Autos,911
+2024,4,Motor Vehicle Theft,Other vehicles,90
+2024,4,Motor Vehicle Theft,Trucks and buses,317
+2024,4,Rape,Attempted forcible rape,2
+2024,4,Rape,Rape by force,58
+2024,4,Robbery,Firearm,74
+2024,4,Robbery,Knife/cutting instrument,22
+2024,4,Robbery,Other dangerous weapon,37
+2024,4,Robbery,Strong-arm,186
+2024,5,Aggravated Assault,Firearm,241
+2024,5,Aggravated Assault,Hands/feet,315
+2024,5,Aggravated Assault,Knife/cutting instrument,107
+2024,5,Aggravated Assault,Other dangerous weapon,228
+2024,5,Assault,Other assaults-simple,1395
+2024,5,Burglary,Attempted forcible entry,54
+2024,5,Burglary,Forcible entry,614
+2024,5,Burglary,Unlawful entry-No force,197
+2024,5,Criminal Homicide,Murder,13
+2024,5,Larceny-Theft,Larceny-Theft,2806
+2024,5,Motor Vehicle Theft,Autos,779
+2024,5,Motor Vehicle Theft,Other vehicles,79
+2024,5,Motor Vehicle Theft,Trucks and buses,332
+2024,5,Rape,Attempted forcible rape,4
+2024,5,Rape,Rape by force,53
+2024,5,Robbery,Firearm,85
+2024,5,Robbery,Knife/cutting instrument,26
+2024,5,Robbery,Other dangerous weapon,42
+2024,5,Robbery,Strong-arm,218
+2024,6,Aggravated Assault,Firearm,196
+2024,6,Aggravated Assault,Hands/feet,278
+2024,6,Aggravated Assault,Knife/cutting instrument,119
+2024,6,Aggravated Assault,Other dangerous weapon,215
+2024,6,Assault,Other assaults-simple,1331
+2024,6,Burglary,Attempted forcible entry,62
+2024,6,Burglary,Forcible entry,613
+2024,6,Burglary,Unlawful entry-No force,197
+2024,6,Criminal Homicide,Murder,19
+2024,6,Larceny-Theft,Larceny-Theft,2660
+2024,6,Motor Vehicle Theft,Autos,856
+2024,6,Motor Vehicle Theft,Other vehicles,87
+2024,6,Motor Vehicle Theft,Trucks and buses,296
+2024,6,Rape,Attempted forcible rape,5
+2024,6,Rape,Rape by force,54
+2024,6,Robbery,Firearm,67
+2024,6,Robbery,Knife/cutting instrument,22
+2024,6,Robbery,Other dangerous weapon,46
+2024,6,Robbery,Strong-arm,191
+2024,7,Aggravated Assault,Firearm,216
+2024,7,Aggravated Assault,Hands/feet,306
+2024,7,Aggravated Assault,Knife/cutting instrument,122
+2024,7,Aggravated Assault,Other dangerous weapon,211
+2024,7,Assault,Other assaults-simple,1302
+2024,7,Burglary,Attempted forcible entry,51
+2024,7,Burglary,Forcible entry,653
+2024,7,Burglary,Unlawful entry-No force,184
+2024,7,Criminal Homicide,Murder,19
+2024,7,Larceny-Theft,Larceny-Theft,2633
+2024,7,Motor Vehicle Theft,Autos,843
+2024,7,Motor Vehicle Theft,Other vehicles,97
+2024,7,Motor Vehicle Theft,Trucks and buses,263
+2024,7,Rape,Attempted forcible rape,3
+2024,7,Rape,Rape by force,46
+2024,7,Robbery,Firearm,110
+2024,7,Robbery,Knife/cutting instrument,29
+2024,7,Robbery,Other dangerous weapon,39
+2024,7,Robbery,Strong-arm,207
+2024,8,Aggravated Assault,Firearm,222
+2024,8,Aggravated Assault,Hands/feet,346
+2024,8,Aggravated Assault,Knife/cutting instrument,143
+2024,8,Aggravated Assault,Other dangerous weapon,232
+2024,8,Assault,Other assaults-simple,1483
+2024,8,Burglary,Attempted forcible entry,72
+2024,8,Burglary,Forcible entry,599
+2024,8,Burglary,Unlawful entry-No force,177
+2024,8,Criminal Homicide,Murder,11
+2024,8,Larceny-Theft,Larceny-Theft,2828
+2024,8,Motor Vehicle Theft,Autos,866
+2024,8,Motor Vehicle Theft,Other vehicles,104
+2024,8,Motor Vehicle Theft,Trucks and buses,277
+2024,8,Rape,Attempted forcible rape,8
+2024,8,Rape,Rape by force,41
+2024,8,Robbery,Firearm,91
+2024,8,Robbery,Knife/cutting instrument,24
+2024,8,Robbery,Other dangerous weapon,43
+2024,8,Robbery,Strong-arm,179
+2024,9,Aggravated Assault,Firearm,201
+2024,9,Aggravated Assault,Hands/feet,344
+2024,9,Aggravated Assault,Knife/cutting instrument,116
+2024,9,Aggravated Assault,Other dangerous weapon,218
+2024,9,Assault,Other assaults-simple,1444
+2024,9,Burglary,Attempted forcible entry,49
+2024,9,Burglary,Forcible entry,577
+2024,9,Burglary,Unlawful entry-No force,173
+2024,9,Criminal Homicide,Murder,15
+2024,9,Larceny-Theft,Larceny-Theft,2468
+2024,9,Motor Vehicle Theft,Autos,811
+2024,9,Motor Vehicle Theft,Other vehicles,122
+2024,9,Motor Vehicle Theft,Trucks and buses,261
+2024,9,Rape,Attempted forcible rape,3
+2024,9,Rape,Rape by force,61
+2024,9,Robbery,Firearm,71
+2024,9,Robbery,Knife/cutting instrument,23
+2024,9,Robbery,Other dangerous weapon,45
+2024,9,Robbery,Strong-arm,196
+2024,10,Aggravated Assault,Firearm,203
+2024,10,Aggravated Assault,Hands/feet,300
+2024,10,Aggravated Assault,Knife/cutting instrument,119
+2024,10,Aggravated Assault,Other dangerous weapon,228
+2024,10,Assault,Other assaults-simple,1342
+2024,10,Burglary,Attempted forcible entry,59
+2024,10,Burglary,Forcible entry,575
+2024,10,Burglary,Unlawful entry-No force,183
+2024,10,Criminal Homicide,Manslaughter,1
+2024,10,Criminal Homicide,Murder,26
+2024,10,Larceny-Theft,Larceny-Theft,2752
+2024,10,Motor Vehicle Theft,Autos,945
+2024,10,Motor Vehicle Theft,Other vehicles,101
+2024,10,Motor Vehicle Theft,Trucks and buses,351
+2024,10,Rape,Attempted forcible rape,5
+2024,10,Rape,Rape by force,54
+2024,10,Robbery,Firearm,68
+2024,10,Robbery,Knife/cutting instrument,25
+2024,10,Robbery,Other dangerous weapon,49
+2024,10,Robbery,Strong-arm,179
+2024,11,Aggravated Assault,Firearm,212
+2024,11,Aggravated Assault,Hands/feet,295
+2024,11,Aggravated Assault,Knife/cutting instrument,89
+2024,11,Aggravated Assault,Other dangerous weapon,197
+2024,11,Assault,Other assaults-simple,1267
+2024,11,Burglary,Attempted forcible entry,72
+2024,11,Burglary,Forcible entry,630
+2024,11,Burglary,Unlawful entry-No force,187
+2024,11,Criminal Homicide,Murder,17
+2024,11,Larceny-Theft,Larceny-Theft,2642
+2024,11,Motor Vehicle Theft,Autos,905
+2024,11,Motor Vehicle Theft,Other vehicles,99
+2024,11,Motor Vehicle Theft,Trucks and buses,345
+2024,11,Rape,Attempted forcible rape,0
+2024,11,Rape,Rape by force,56
+2024,11,Robbery,Firearm,80
+2024,11,Robbery,Knife/cutting instrument,29
+2024,11,Robbery,Other dangerous weapon,47
+2024,11,Robbery,Strong-arm,185
+2024,12,Aggravated Assault,Firearm,210
+2024,12,Aggravated Assault,Hands/feet,281
+2024,12,Aggravated Assault,Knife/cutting instrument,110
+2024,12,Aggravated Assault,Other dangerous weapon,178
+2024,12,Assault,Other assaults-simple,1168
+2024,12,Burglary,Attempted forcible entry,57
+2024,12,Burglary,Forcible entry,647
+2024,12,Burglary,Unlawful entry-No force,191
+2024,12,Criminal Homicide,Manslaughter,0
+2024,12,Criminal Homicide,Murder,17
+2024,12,Larceny-Theft,Larceny-Theft,3010
+2024,12,Motor Vehicle Theft,Autos,946
+2024,12,Motor Vehicle Theft,Other vehicles,86
+2024,12,Motor Vehicle Theft,Trucks and buses,322
+2024,12,Rape,Attempted forcible rape,5
+2024,12,Rape,Rape by force,43
+2024,12,Robbery,Firearm,71
+2024,12,Robbery,Knife/cutting instrument,26
+2024,12,Robbery,Other dangerous weapon,48
+2024,12,Robbery,Strong-arm,212
+2025,1,Aggravated Assault,Firearm,214
+2025,1,Aggravated Assault,Hands/feet,317
+2025,1,Aggravated Assault,Knife/cutting instrument,87
+2025,1,Aggravated Assault,Other dangerous weapon,185
+2025,1,Assault,Other assaults-simple,1241
+2025,1,Burglary,Attempted forcible entry,48
+2025,1,Burglary,Forcible entry,706
+2025,1,Burglary,Unlawful entry-No force,155
+2025,1,Criminal Homicide,Murder,15
+2025,1,Larceny-Theft,Larceny-Theft,2769
+2025,1,Motor Vehicle Theft,Autos,863
+2025,1,Motor Vehicle Theft,Other vehicles,86
+2025,1,Motor Vehicle Theft,Trucks and buses,323
+2025,1,Rape,Attempted forcible rape,3
+2025,1,Rape,Rape by force,53
+2025,1,Robbery,Firearm,88
+2025,1,Robbery,Knife/cutting instrument,21
+2025,1,Robbery,Other dangerous weapon,42
+2025,1,Robbery,Strong-arm,170
+2025,2,Aggravated Assault,Firearm,207
+2025,2,Aggravated Assault,Hands/feet,251
+2025,2,Aggravated Assault,Knife/cutting instrument,103
+2025,2,Aggravated Assault,Other dangerous weapon,204
+2025,2,Assault,Other assaults-simple,1117
+2025,2,Burglary,Attempted forcible entry,58
+2025,2,Burglary,Forcible entry,658
+2025,2,Burglary,Unlawful entry-No force,199
+2025,2,Criminal Homicide,Murder,9
+2025,2,Larceny-Theft,Larceny-Theft,2533
+2025,2,Motor Vehicle Theft,Autos,806
+2025,2,Motor Vehicle Theft,Other vehicles,90
+2025,2,Motor Vehicle Theft,Trucks and buses,255
+2025,2,Rape,Attempted forcible rape,8
+2025,2,Rape,Rape by force,59
+2025,2,Robbery,Firearm,76
+2025,2,Robbery,Knife/cutting instrument,12
+2025,2,Robbery,Other dangerous weapon,41
+2025,2,Robbery,Strong-arm,174
+2025,3,Aggravated Assault,Firearm,199
+2025,3,Aggravated Assault,Hands/feet,327
+2025,3,Aggravated Assault,Knife/cutting instrument,93
+2025,3,Aggravated Assault,Other dangerous weapon,211
+2025,3,Assault,Other assaults-simple,1225
+2025,3,Burglary,Attempted forcible entry,56
+2025,3,Burglary,Forcible entry,649
+2025,3,Burglary,Unlawful entry-No force,190
+2025,3,Criminal Homicide,Murder,16
+2025,3,Larceny-Theft,Larceny-Theft,2645
+2025,3,Motor Vehicle Theft,Autos,796
+2025,3,Motor Vehicle Theft,Other vehicles,93
+2025,3,Motor Vehicle Theft,Trucks and buses,280
+2025,3,Rape,Attempted forcible rape,6
+2025,3,Rape,Rape by force,69
+2025,3,Robbery,Firearm,62
+2025,3,Robbery,Knife/cutting instrument,15
+2025,3,Robbery,Other dangerous weapon,29
+2025,3,Robbery,Strong-arm,184
+2025,4,Aggravated Assault,Firearm,183
+2025,4,Aggravated Assault,Hands/feet,291
+2025,4,Aggravated Assault,Knife/cutting instrument,107
+2025,4,Aggravated Assault,Other dangerous weapon,200
+2025,4,Assault,Other assaults-simple,1316
+2025,4,Burglary,Attempted forcible entry,56
+2025,4,Burglary,Forcible entry,469
+2025,4,Burglary,Unlawful entry-No force,160
+2025,4,Criminal Homicide,Murder,11
+2025,4,Larceny-Theft,Larceny-Theft,2591
+2025,4,Motor Vehicle Theft,Autos,688
+2025,4,Motor Vehicle Theft,Other vehicles,84
+2025,4,Motor Vehicle Theft,Trucks and buses,261
+2025,4,Rape,Attempted forcible rape,4
+2025,4,Rape,Rape by force,56
+2025,4,Robbery,Firearm,70
+2025,4,Robbery,Knife/cutting instrument,17
+2025,4,Robbery,Other dangerous weapon,35
+2025,4,Robbery,Strong-arm,158
+2025,5,Aggravated Assault,Firearm,261
+2025,5,Aggravated Assault,Hands/feet,309
+2025,5,Aggravated Assault,Knife/cutting instrument,117
+2025,5,Aggravated Assault,Other dangerous weapon,223
+2025,5,Assault,Other assaults-simple,1344
+2025,5,Burglary,Attempted forcible entry,43
+2025,5,Burglary,Forcible entry,417
+2025,5,Burglary,Unlawful entry-No force,171
+2025,5,Criminal Homicide,Murder,12
+2025,5,Larceny-Theft,Larceny-Theft,2375
+2025,5,Motor Vehicle Theft,Autos,725
+2025,5,Motor Vehicle Theft,Other vehicles,75
+2025,5,Motor Vehicle Theft,Trucks and buses,240
+2025,5,Rape,Attempted forcible rape,4
+2025,5,Rape,Rape by force,70
+2025,5,Robbery,Firearm,86
+2025,5,Robbery,Knife/cutting instrument,18
+2025,5,Robbery,Other dangerous weapon,40
+2025,5,Robbery,Strong-arm,191
+2025,6,Aggravated Assault,Firearm,218
+2025,6,Aggravated Assault,Hands/feet,312
+2025,6,Aggravated Assault,Knife/cutting instrument,105
+2025,6,Aggravated Assault,Other dangerous weapon,258
+2025,6,Assault,Other assaults-simple,1292
+2025,6,Burglary,Attempted forcible entry,38
+2025,6,Burglary,Forcible entry,460
+2025,6,Burglary,Unlawful entry-No force,145
+2025,6,Criminal Homicide,Murder,12
+2025,6,Larceny-Theft,Larceny-Theft,2243
+2025,6,Motor Vehicle Theft,Autos,737
+2025,6,Motor Vehicle Theft,Other vehicles,114
+2025,6,Motor Vehicle Theft,Trucks and buses,237
+2025,6,Rape,Attempted forcible rape,4
+2025,6,Rape,Rape by force,68
+2025,6,Robbery,Firearm,77
+2025,6,Robbery,Knife/cutting instrument,23
+2025,6,Robbery,Other dangerous weapon,52
+2025,6,Robbery,Strong-arm,163
+2025,7,Aggravated Assault,Firearm,215
+2025,7,Aggravated Assault,Hands/feet,289
+2025,7,Aggravated Assault,Knife/cutting instrument,117
+2025,7,Aggravated Assault,Other dangerous weapon,312
+2025,7,Assault,Other assaults-simple,1252
+2025,7,Burglary,Attempted forcible entry,34
+2025,7,Burglary,Forcible entry,471
+2025,7,Burglary,Unlawful entry-No force,177
+2025,7,Criminal Homicide,Murder,14
+2025,7,Larceny-Theft,Larceny-Theft,2337
+2025,7,Motor Vehicle Theft,Autos,688
+2025,7,Motor Vehicle Theft,Other vehicles,112
+2025,7,Motor Vehicle Theft,Trucks and buses,277
+2025,7,Rape,Attempted forcible rape,7
+2025,7,Rape,Rape by force,62
+2025,7,Robbery,Firearm,51
+2025,7,Robbery,Knife/cutting instrument,26
+2025,7,Robbery,Other dangerous weapon,28
+2025,7,Robbery,Strong-arm,186
+2025,8,Aggravated Assault,Firearm,129
+2025,8,Aggravated Assault,Hands/feet,338
+2025,8,Aggravated Assault,Knife/cutting instrument,101
+2025,8,Aggravated Assault,Other dangerous weapon,257
+2025,8,Assault,Other assaults-simple,1361
+2025,8,Burglary,Attempted forcible entry,60
+2025,8,Burglary,Forcible entry,440
+2025,8,Burglary,Unlawful entry-No force,142
+2025,8,Criminal Homicide,Murder,25
+2025,8,Larceny-Theft,Larceny-Theft,2407
+2025,8,Motor Vehicle Theft,Autos,708
+2025,8,Motor Vehicle Theft,Other vehicles,87
+2025,8,Motor Vehicle Theft,Trucks and buses,266
+2025,8,Rape,Attempted forcible rape,5
+2025,8,Rape,Rape by force,81
+2025,8,Robbery,Firearm,73
+2025,8,Robbery,Knife/cutting instrument,20
+2025,8,Robbery,Other dangerous weapon,37
+2025,8,Robbery,Strong-arm,199
+2025,9,Aggravated Assault,Firearm,164
+2025,9,Aggravated Assault,Hands/feet,307
+2025,9,Aggravated Assault,Knife/cutting instrument,104
+2025,9,Aggravated Assault,Other dangerous weapon,204
+2025,9,Assault,Other assaults-simple,1333
+2025,9,Burglary,Attempted forcible entry,41
+2025,9,Burglary,Forcible entry,392
+2025,9,Burglary,Unlawful entry-No force,135
+2025,9,Criminal Homicide,Murder,9
+2025,9,Larceny-Theft,Larceny-Theft,2410
+2025,9,Motor Vehicle Theft,Autos,641
+2025,9,Motor Vehicle Theft,Other vehicles,74
+2025,9,Motor Vehicle Theft,Trucks and buses,226
+2025,9,Rape,Attempted forcible rape,3
+2025,9,Rape,Rape by force,59
+2025,9,Robbery,Firearm,70
+2025,9,Robbery,Knife/cutting instrument,10
+2025,9,Robbery,Other dangerous weapon,29
+2025,9,Robbery,Strong-arm,205
+2025,10,Aggravated Assault,Firearm,191
+2025,10,Aggravated Assault,Hands/feet,280
+2025,10,Aggravated Assault,Knife/cutting instrument,105
+2025,10,Aggravated Assault,Other dangerous weapon,179
+2025,10,Assault,Other assaults-simple,1303
+2025,10,Burglary,Attempted forcible entry,41
+2025,10,Burglary,Forcible entry,396
+2025,10,Burglary,Unlawful entry-No force,175
+2025,10,Criminal Homicide,Murder,11
+2025,10,Larceny-Theft,Larceny-Theft,2345
+2025,10,Motor Vehicle Theft,Autos,644
+2025,10,Motor Vehicle Theft,Other vehicles,83
+2025,10,Motor Vehicle Theft,Trucks and buses,218
+2025,10,Rape,Attempted forcible rape,4
+2025,10,Rape,Rape by force,61
+2025,10,Robbery,Firearm,66
+2025,10,Robbery,Knife/cutting instrument,24
+2025,10,Robbery,Other dangerous weapon,49
+2025,10,Robbery,Strong-arm,200
+2025,11,Aggravated Assault,Firearm,184
+2025,11,Aggravated Assault,Hands/feet,291
+2025,11,Aggravated Assault,Knife/cutting instrument,88
+2025,11,Aggravated Assault,Other dangerous weapon,226
+2025,11,Assault,Other assaults-simple,1138
+2025,11,Burglary,Attempted forcible entry,39
+2025,11,Burglary,Forcible entry,433
+2025,11,Burglary,Unlawful entry-No force,126
+2025,11,Criminal Homicide,Murder,13
+2025,11,Larceny-Theft,Larceny-Theft,2467
+2025,11,Motor Vehicle Theft,Autos,611
+2025,11,Motor Vehicle Theft,Other vehicles,74
+2025,11,Motor Vehicle Theft,Trucks and buses,212
+2025,11,Rape,Attempted forcible rape,1
+2025,11,Rape,Rape by force,44
+2025,11,Robbery,Firearm,44
+2025,11,Robbery,Knife/cutting instrument,16
+2025,11,Robbery,Other dangerous weapon,46
+2025,11,Robbery,Strong-arm,194
+2025,12,Aggravated Assault,Firearm,212
+2025,12,Aggravated Assault,Hands/feet,320
+2025,12,Aggravated Assault,Knife/cutting instrument,130
+2025,12,Aggravated Assault,Other dangerous weapon,210
+2025,12,Assault,Other assaults-simple,1184
+2025,12,Burglary,Attempted forcible entry,34
+2025,12,Burglary,Forcible entry,486
+2025,12,Burglary,Unlawful entry-No force,153
+2025,12,Criminal Homicide,Murder,11
+2025,12,Larceny-Theft,Larceny-Theft,2512
+2025,12,Motor Vehicle Theft,Autos,616
+2025,12,Motor Vehicle Theft,Other vehicles,78
+2025,12,Motor Vehicle Theft,Trucks and buses,229
+2025,12,Rape,Attempted forcible rape,0
+2025,12,Rape,Rape by force,63
+2025,12,Robbery,Firearm,36
+2025,12,Robbery,Knife/cutting instrument,14
+2025,12,Robbery,Other dangerous weapon,30
+2025,12,Robbery,Strong-arm,211
+2026,1,Aggravated Assault,Firearm,146
+2026,1,Aggravated Assault,Hands/feet,297
+2026,1,Aggravated Assault,Knife/cutting instrument,89
+2026,1,Aggravated Assault,Other dangerous weapon,199
+2026,1,Assault,Other assaults-simple,1238
+2026,1,Burglary,Attempted forcible entry,39
+2026,1,Burglary,Forcible entry,431
+2026,1,Burglary,Unlawful entry-No force,171
+2026,1,Criminal Homicide,Murder,10
+2026,1,Larceny-Theft,Larceny-Theft,2520
+2026,1,Motor Vehicle Theft,Autos,635
+2026,1,Motor Vehicle Theft,Other vehicles,76
+2026,1,Motor Vehicle Theft,Trucks and buses,200
+2026,1,Rape,Attempted forcible rape,2
+2026,1,Rape,Rape by force,69
+2026,1,Robbery,Firearm,61
+2026,1,Robbery,Knife/cutting instrument,15
+2026,1,Robbery,Other dangerous weapon,45
+2026,1,Robbery,Strong-arm,197
+2026,2,Aggravated Assault,Firearm,140
+2026,2,Aggravated Assault,Hands/feet,329
+2026,2,Aggravated Assault,Knife/cutting instrument,80
+2026,2,Aggravated Assault,Other dangerous weapon,183
+2026,2,Assault,Other assaults-simple,1229
+2026,2,Burglary,Attempted forcible entry,37
+2026,2,Burglary,Forcible entry,390
+2026,2,Burglary,Unlawful entry-No force,120
+2026,2,Criminal Homicide,Murder,14
+2026,2,Larceny-Theft,Larceny-Theft,2456
+2026,2,Motor Vehicle Theft,Autos,518
+2026,2,Motor Vehicle Theft,Other vehicles,66
+2026,2,Motor Vehicle Theft,Trucks and buses,146
+2026,2,Rape,Attempted forcible rape,4
+2026,2,Rape,Rape by force,65
+2026,2,Robbery,Firearm,37
+2026,2,Robbery,Knife/cutting instrument,10
+2026,2,Robbery,Other dangerous weapon,46
+2026,2,Robbery,Strong-arm,177
